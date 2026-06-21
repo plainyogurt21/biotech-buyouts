@@ -11,9 +11,20 @@ import json
 import re
 import datetime as dt
 import statistics as st
+from pathlib import Path
 
 from common import (DATA, REPORTS, DEALS_CSV, DEALS_JSON, PRICES_CSV, INFLECTIONS_CSV,
                     first_date, first_money, get_field, section, parse_table_rows, num)
+
+# Web-verified per-ticker corrections for deals whose price-feed-derived premium
+# is wrong (foreign-ADR currency mismatch, or a bad feed print). See overrides.json.
+OVERRIDES_PATH = Path(__file__).resolve().parent / "overrides.json"
+OVERRIDES = {k: v for k, v in json.loads(OVERRIDES_PATH.read_text()).items()
+             if not k.startswith("_")} if OVERRIDES_PATH.exists() else {}
+# fields an override is allowed to replace on the computed deal row
+OVERRIDE_FIELDS = ("currency", "unaffected_close", "last_pre_close",
+                   "premium_to_unaffected", "premium_to_last",
+                   "runup_4wk_pct", "pct_premium_pre_captured")
 
 # merger-sub / shell-entity name patterns (so we resolve to the real parent)
 SUB_RE = re.compile(r"\b(merger sub|acquisition (corp|corporation|company|sub)|"
@@ -202,8 +213,18 @@ def main():
                 if deal_price and shares_econ else None,
             "ann_to_close_days": days_between(ann, close_d),
             "ann_to_tender_days": days_between(ann, tender_d),
+            "currency": "USD",
+            "premium_override": False,
+            "override_source": "",
             **leak,
         }
+        ov = OVERRIDES.get(row["ticker"])
+        if ov:
+            for k in OVERRIDE_FIELDS:
+                if k in ov:
+                    row[k] = ov[k]
+            row["premium_override"] = True
+            row["override_source"] = ov.get("source", "")
         deals.append(row)
         for p in adj:
             all_prices.append({"file": fname, "ticker": row["ticker"],

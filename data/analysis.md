@@ -7,7 +7,7 @@ Deterministic fields (premium, size, trailing price moves) come from `deals.json
 ## Portfolio Summary
 
 - **Deals analyzed:** 238
-- **Premium (vs unaffected):** median **59%**, range -98%–4900% (n=230)
+- **Premium (vs unaffected):** median **59%**, range -98%–482% (n=230)
 - **Announcement → close:** median **44 days**
 - **Deals with a CVR:** 59 of 238
 - **Trailing return to unaffected (median):** 3mo +6%, 6mo +7%, 12mo -5%, 24mo -12%
@@ -46,7 +46,7 @@ Deterministic fields (premium, size, trailing price moves) come from `deals.json
 | GENELABS TECHNOLOGIES, INC. | GNLB | GlaxoSmithKline plc | 2008-10-29 | $57M | 177% | Late-stage (Prestara) + Discovery/Preclinical (HCV) | $1.03→$1.30 | 23 | 1.3 mo | both | no | -31% | -45% | -75% | -70% |
 | ALPHARMA INC | ALO | King Pharmaceuticals, Inc. | 2008-11-24 | $1.5B | 26% | NDA / Priority Review lead + 1 marketed drug | $33.00→$37.00 | 3 | 4.5 mo | inbound | yes | +18% | +15% | +42% | +33% |
 | Omrix Biopharmaceuticals, Inc. | OMRI | Johnson & Johnson | 2008-11-24 | $428M | 69% | Phase 3 lead + 2 marketed products | $21.00→$25.00 | 4 | 3.8 mo | both | yes | -22% | -5% | -56% | -48% |
-| MEMORY PHARMACEUTICALS CORP | MEMY | Hoffmann-La Roche Inc. | 2008-11-25 | $50M | 771% | Phase 2 lead + Phase 1 and 2 assets | $0.55→$0.61 | 2 | 1.2 mo | inbound | no | -77% | -81% | -93% | -97% |
+| MEMORY PHARMACEUTICALS CORP | MEMY | Hoffmann-La Roche Inc. | 2008-11-25 | $50M | 319% | Phase 2 lead + Phase 1 and 2 assets | $0.55→$0.61 | 2 | 1.2 mo | inbound | no | -77% | -81% | -93% | -97% |
 | Indevus Pharmaceuticals, Inc. | ENDP | Endo Pharmaceuticals Holdi | 2009-01-05 | $352M | 87% | 1 approved drug + Phase 3/NDA lead assets | $6.50→$7.50 | 1 | 3.6 mo | inbound | no | +28% | +75% | -68% | -65% |
 | Targanta Therapeutics Corporation | TARG | The Medicines Company | 2009-01-12 | $42M | 92% | Phase 3 (Complete Response Letter received) | $1.80→$6.55 | 26 | 4.3 mo | outbound | no | -85% | -86% | -89% | — |
 | IDM PHARMA, INC. | IDMI | Takeda Pharmaceutical Comp | 2009-05-18 | $67M | 43% | Approved (Europe) / Phase 3 (US) | $1.94→$2.64 | 50 | 29.3 mo | outbound | no | +1% | +11% | -19% | -42% |
@@ -124,9 +124,9 @@ Deterministic fields (premium, size, trailing price moves) come from `deals.json
 | REPROS THERAPEUTICS INC. | RPRX | Allergan plc | 2017-12-12 | $26M | 63% | Phase 3 (Enclomiphene) and Phase 2 (Proellex) | $0.45→$0.67 | 6 | 8.4 mo | inbound | no | +17% | -51% | -77% | -68% |
 | Ignyta, Inc. | RXDX | Roche Holdings, Inc. | 2017-12-22 | $1.8B | 62% | Phase 2 lead asset | $23.00→$27.00 | 26 | 19.2 mo | both | no | +79% | +142% | +145% | +22% |
 | Sucampo Pharmaceuticals, Inc. | SCMP | Mallinckrodt plc (Irish pu | 2017-12-26 | $851M | 71% | Commercial with 1 approved drug + Phase 3 pipeline | $17.00→$18.00 | 5 | 3.0 mo | inbound | no | -7% | +3% | -33% | -41% |
-| TiGenix NV | TIG | Takeda Pharmaceutical Comp | 2018-01-05 | $527M | -92% | Approved (EU) / Phase 3 (US) | $1.25→$1.78 | 1 | 6.4 mo | inbound | no | -3% | +28% | +61% | — |
+| TiGenix NV | TIG | Takeda Pharmaceutical Comp | 2018-01-05 | $527M | 82% | Approved (EU) / Phase 3 (US) | $1.25→$1.78 | 1 | 6.4 mo | inbound | no | -3% | +28% | +61% | — |
 | Bioverativ Inc. | BIVV | Sanofi | 2018-01-22 | $11.4B | 94% | Commercial + 2 marketed drugs | $98.50→$105.00 | 1 | 8.4 mo | inbound | yes | -5% | -14% | +22% | — |
-| Ablynx NV | ABLX | Sanofi | 2018-01-29 | $3.4B | 80% | Pre-marketing lead asset + Phase 2 pipeline | $26.75→$45.00 | 10 | 0.7 mo | both | yes | — | — | — | — |
+| Ablynx NV | ABLX | Sanofi | 2018-01-29 | $3.4B | 21% | Pre-marketing lead asset + Phase 2 pipeline | $26.75→$45.00 | 10 | 0.7 mo | both | yes | — | — | — | — |
 | AveXis, Inc. | AVXS | Novartis AG | 2018-04-09 | $8.0B | 59% | Phase 3 / BLA Preparation | $112.00→$218.00 | 4 | 1.7 mo | inbound | yes | +37% | +47% | +90% | +482% |
 | ARMO BioSciences, Inc. | ARMO | Eli Lilly and Company | 2018-05-10 | $1.5B | 39% | Phase 3 lead asset, pre-revenue | $48.00→$50.00 | 4 | 1.7 mo | both | no | +21% | — | — | — |
 | JUNIPER PHARMACEUTICALS INC | JNP | Catalent, Inc. | 2018-07-03 | $128M | 29% | Phase 2b failure; commercial CDMO and progesterone gel business | $8.00→$11.50 | 38 | 4.5 mo | both | no | +1% | +77% | +98% | +13% |
@@ -170,7 +170,7 @@ Deterministic fields (premium, size, trailing price moves) come from `deals.json
 | BioDelivery Sciences International | BDSI | Collegium Pharmaceuticals  | 2022-02-14 | $569M | 60% | Commercial stage + Phase 3 | $4.60→$5.60 | 4 | 1.8 mo | inbound | no | +8% | +13% | -19% | -33% |
 | Checkmate Pharmaceuticals, Inc. | CMPI | Regeneron Pharmaceuticals, | 2022-04-19 | $231M | 233% | Phase 1b/2 lead asset | $7.50→$10.50 | 6 | 16.6 mo | inbound | no | +11% | -35% | -77% | -78% |
 | Entasis Therapeutics Holdings Inc. | ETTX | Innoviva, Inc. | 2022-05-23 | $105M | 17% | Phase 3 lead + Phase 3 pipeline | $1.80→$2.20 | 35 | 3.7 mo | both | yes | +8% | -29% | -6% | -32% |
-| TherapeuticsMD, Inc. | TXMD | EW Healthcare Partners | 2022-05-31 | $88M | 4900% | Commercial with 3 approved drugs (IMVEXXY, ANNOVERA, BIJUVA) | $10.00→$10.00 | 83 | 4.5 mo | outbound | no | -29% | -73% | -83% | -83% |
+| TherapeuticsMD, Inc. | TXMD | EW Healthcare Partners | 2022-05-31 | $88M | 367% | Commercial with 3 approved drugs (IMVEXXY, ANNOVERA, BIJUVA) | $10.00→$10.00 | 83 | 4.5 mo | outbound | no | -29% | -73% | -83% | -83% |
 | Turning Point Therapeutics, Inc. | TPTX | Bristol-Myers Squibb Compa | 2022-06-03 | $3.8B | 184% | Phase 1/2 (Registrational) lead asset | $58.00→$76.00 | 33 | 4.7 mo | outbound | no | -25% | -36% | -65% | -57% |
 | Radius Health, Inc. | RDUS | Ginger Acquisition Inc. | 2022-06-23 | $476M | 60% | Commercial + Phase 2/3 pipeline | $9.00→$10.00 | 70 | 4.9 mo | outbound | no | -10% | -64% | -70% | -56% |
 | Epizyme, Inc. | EPZM | Ipsen S.A. | 2022-06-27 | $244M | 222% | Commercial + Phase 3 confirmatory | $1.10→$1.45 | 38 | 6.8 mo | inbound | no | -70% | -87% | -95% | -97% |
@@ -201,20 +201,20 @@ Deterministic fields (premium, size, trailing price moves) come from `deals.json
 | Icosavax, Inc. | ICVX | AstraZeneca PLC | 2023-12-12 | $762M | 119% | Phase 2 lead, Pre-revenue | $12.00→$15.00 | 14 | 16.7 mo | both | no | -12% | -15% | +175% | -72% |
 | Theseus Pharmaceuticals, Inc. | THRX | Concentra Biosciences, LLC | 2023-12-22 | $181M | 12% | Preclinical/Early Clinical, lead asset discontinued | $3.80→$4.05 | 71 | 0.9 mo | both | yes | +16% | -67% | -45% | -68% |
 | RayzeBio, Inc. | RYZB | Bristol-Myers Squibb Compa | 2023-12-26 | $3.8B | 173% | Phase 3 lead asset | $36.00→$62.50 | 4 | 1.6 mo | inbound | no | -5% | — | — | — |
-| MorphoSys AG | MOR | Novartis AG | 2024-02-05 | $2.6B | 605% | Phase 3 lead oncology pipeline | $68.00→$68.00 | 2 | 2.3 mo | inbound | no | +57% | +24% | +149% | +30% |
+| MorphoSys AG | MOR | Novartis AG | 2024-02-05 | $2.6B | 89% | Phase 3 lead oncology pipeline | $68.00→$68.00 | 2 | 2.3 mo | inbound | no | +57% | +24% | +149% | +30% |
 | CymaBay Therapeutics, Inc. | CBAY | Gilead Sciences, Inc. | 2024-02-12 | $3.7B | 37% | Phase 3 lead asset | $23.00→$32.50 | 22 | 13.9 mo | inbound | no | +76% | +105% | +265% | +603% |
 | Kinnate Biopharma Inc. | KNTE | XOMA Corporation | 2024-02-16 | $122M | 8% | Clinical stage, Phase 1 lead asset | $2.17→$2.59 | 119 | 3.1 mo | outbound | no | +110% | -22% | -63% | -73% |
 | NGM Biopharmaceuticals, Inc. | NGM | The Column Group, LP (TCG) | 2024-02-26 | $129M | 4% | Clinical-stage, Phase 2 lead | $1.45→$1.55 | 8 | 8.0 mo | inbound | no | +94% | -35% | -71% | -90% |
 | Societal CDMO, Inc. | SCTL | CoreRx, Inc. | 2024-02-28 | $116M | 214% | Commercial CDMO services + legacy products | $0.42→$1.10 | 4 | 4.1 mo | outbound | no | +0% | -60% | -74% | -80% |
 | ALPINE IMMUNE SCIENCES, INC. | ALPN | Vertex Pharmaceuticals Inc | 2024-04-10 | $4.3B | 81% | Phase 1b/2a, Phase 3 planned | $60.00→$65.00 | 5 | 12.1 mo | both | no | +113% | +188% | +397% | +349% |
 | Deciphera Pharmaceuticals, Inc. | DCPH | ONO Pharmaceutical Co., Lt | 2024-04-29 | $2.2B | 63% | Phase 3 lead + 1 approved drug | $19.00→$25.60 | 5 | 22.5 mo | inbound | no | -2% | +24% | +2% | +62% |
-| Calliditas Therapeutics AB (publ) | CALT | Asahi Kasei Corporation | 2024-05-28 | $12.5B | 967% | Commercial | $131.00→$208.00 | 4 | 13.5 mo | both | no | -14% | +21% | -16% | +2% |
+| Calliditas Therapeutics AB (publ) | CALT | Asahi Kasei Corporation | 2024-05-28 | $12.5B | 83% | Commercial | $131.00→$208.00 | 4 | 13.5 mo | both | no | -14% | +21% | -16% | +2% |
 | Morphic Holding, Inc. | MORF | Eli Lilly and Company | 2024-07-08 | $2.9B | 85% | Phase 2b lead asset | $46.00→$57.00 | 3 | 42.3 mo | both | no | -17% | +13% | -50% | +27% |
 | G1 Therapeutics, Inc. | GTHX | Pharmacosmos A/S | 2024-08-07 | $378M | 185% | Phase 3 lead + 1 approved drug | $2.25→$7.15 | 14 | 20.2 mo | both | no | -47% | -14% | +4% | -80% |
 | Revance Therapeutics, Inc. | RVNC | Crown Holdings Interco LLC | 2024-08-12 | $383M | 2% | Commercial-stage, 2 primary products (DAXXIFY + RHA Collection) | $2.25→$6.66 | 16 | 9.0 mo | both | no | -13% | -40% | -84% | -82% |
 | Longboard Pharmaceuticals, Inc. | LBPH | H. Lundbeck A/S | 2024-10-14 | $2.3B | 75% | Phase 3 ready lead asset | $29.00→$60.00 | 2 | 10.3 mo | inbound | no | +85% | +78% | +451% | +1014% |
 | Lumos Pharma, Inc. | LUMO | Double Point Ventures LLC | 2024-10-23 | $37M | 8% | Phase 3 ready, lead asset LUM-201 | $2.83→$4.25 | 51 | 9.7 mo | both | no | +76% | +41% | +34% | -57% |
-| Poseida Therapeutics, Inc. | PSTV | F. Hoffmann-La Roche Ltd | 2024-11-26 | $880M | 567% | Phase 1/1b lead assets | $5.75→$9.00 | 4 | 44.7 mo | both | no | -28% | -20% | +26% | +221% |
+| Poseida Therapeutics, Inc. | PSTV | F. Hoffmann-La Roche Ltd | 2024-11-26 | $880M | 215% | Phase 1/1b lead assets | $5.75→$9.00 | 4 | 44.7 mo | both | no | -28% | -20% | +26% | +221% |
 | MARINUS PHARMACEUTICALS, INC. | MRNS | Immedica Pharma AB | 2024-12-30 | $30M | 72% | Commercial (CDD) + Phase 3 failures (RSE/TSC) | $0.50→$0.55 | 77 | 1.4 mo | outbound | no | -77% | -77% | -96% | -93% |
 | bluebird bio, Inc. | BLUE | Beacon Parent Holdings, L. | 2025-02-21 | $29M | -62% | Commercial with 3 approved gene therapies | $3.00→$5.00 | 103 | 3.3 mo | both | no | +1525% | +643% | +519% | +52% |
 | Chimerix, Inc. | CMRX | Jazz Pharmaceuticals Publi | 2025-03-05 | $802M | 117% | Phase 3 lead + NDA accepted with priority review | $5.00→$8.55 | 8 | 2.7 mo | both | no | +298% | +380% | +324% | +190% |
@@ -642,7 +642,7 @@ Deterministic fields (premium, size, trailing price moves) come from `deals.json
 - **Acquirer:** Hoffmann-La Roche Inc.
 - **Announced / Closed:** 2008-11-25 / 2009-01-05
 - **Deal size:** $50M  ·  $0.61/sh
-- **Premium (vs unaffected):** 771%
+- **Premium (vs unaffected):** 319%
 - **Stage:** Phase 2 lead + Phase 1 and 2 assets
 - **Value-inflecting events:** —
 - **Offer range (low→high):** $0.55 → $0.61
@@ -1734,7 +1734,7 @@ Deterministic fields (premium, size, trailing price moves) come from `deals.json
 - **Acquirer:** Takeda Pharmaceutical Company Limited
 - **Announced / Closed:** 2018-01-05 / —
 - **Deal size:** $527M  ·  $1.78/sh
-- **Premium (vs unaffected):** -92%
+- **Premium (vs unaffected):** 82%
 - **Stage:** Approved (EU) / Phase 3 (US)
 - **Value-inflecting events:** Positive CHMP Opinion for Cx601; Execution of Mesoblast Licensing Agreement; European marketing authorization for Cx601
 - **Offer range (low→high):** $1.25 → $1.78
@@ -1762,7 +1762,7 @@ Deterministic fields (premium, size, trailing price moves) come from `deals.json
 - **Acquirer:** Sanofi
 - **Announced / Closed:** 2018-01-29 / —
 - **Deal size:** $3.4B  ·  $45.00/sh
-- **Premium (vs unaffected):** 80%
+- **Premium (vs unaffected):** 21%
 - **Stage:** Pre-marketing lead asset + Phase 2 pipeline
 - **Value-inflecting events:** Novo Nordisk public disclosure of unsolicited bid; Caplacizumab (Capla) pre-marketing stage; Sanofi superior offer reports
 - **Offer range (low→high):** $26.75 → $45.00
@@ -2378,7 +2378,7 @@ Deterministic fields (premium, size, trailing price moves) come from `deals.json
 - **Acquirer:** EW Healthcare Partners
 - **Announced / Closed:** 2022-05-31 / —
 - **Deal size:** $88M  ·  $10.00/sh
-- **Premium (vs unaffected):** 4900%
+- **Premium (vs unaffected):** 367%
 - **Stage:** Commercial with 3 approved drugs (IMVEXXY, ANNOVERA, BIJUVA)
 - **Value-inflecting events:** ANNOVERA manufacturing failure rates; FDA sNDA approval (May 20, 2022); Sixth Street debt maturity/liquidity crisis; Sale of vitaMedMD and BocaGreenMD assets
 - **Offer range (low→high):** $10.00 → $10.00
@@ -2812,7 +2812,7 @@ Deterministic fields (premium, size, trailing price moves) come from `deals.json
 - **Acquirer:** Novartis AG
 - **Announced / Closed:** 2024-02-05 / 2024-05-31
 - **Deal size:** $2.6B  ·  $68.00/sh
-- **Premium (vs unaffected):** 605%
+- **Premium (vs unaffected):** 89%
 - **Stage:** Phase 3 lead oncology pipeline
 - **Value-inflecting events:** —
 - **Offer range (low→high):** $68.00 → $68.00
@@ -2910,7 +2910,7 @@ Deterministic fields (premium, size, trailing price moves) come from `deals.json
 - **Acquirer:** Asahi Kasei Corporation
 - **Announced / Closed:** 2024-05-28 / —
 - **Deal size:** $12.5B  ·  $208.00/sh
-- **Premium (vs unaffected):** 967%
+- **Premium (vs unaffected):** 83%
 - **Stage:** Commercial
 - **Value-inflecting events:** —
 - **Offer range (low→high):** $131.00 → $208.00
@@ -2994,7 +2994,7 @@ Deterministic fields (premium, size, trailing price moves) come from `deals.json
 - **Acquirer:** F. Hoffmann-La Roche Ltd
 - **Announced / Closed:** 2024-11-26 / 2025-01-08
 - **Deal size:** $880M  ·  $9.00/sh  + CVR
-- **Premium (vs unaffected):** 567%
+- **Premium (vs unaffected):** 215%
 - **Stage:** Phase 1/1b lead assets
 - **Value-inflecting events:** Strategic global collaboration with Roche (July 2022); Astellas $50 million strategic investment (August 2023)
 - **Offer range (low→high):** $5.75 → $9.00
