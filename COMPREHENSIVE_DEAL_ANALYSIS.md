@@ -8,9 +8,10 @@
 
 | Metric | Value |
 | --- | --- |
-| Deals with a computable premium | 195 |
-| Median premium | +65% |
-| Premium range | -15% to +660% |
+| Deals with a computable premium | 233 |
+| — stated in filing / computed from price feed | 195 / 38 |
+| Median premium | +59% |
+| Premium range | -62% to +660% |
 | Median # parties interested | 3 |
 | Median engagement→signing | 130 days (~4.3 mo) |
 | Inbound (buyer approached) | 125 |
@@ -26,13 +27,13 @@
 | Virbac Corporation | VBAC | Labogroup Holding, Inc. | 2006-08-08 | 47.4 | commercial | +19% | $4.2→$5.8 | 3 | 1 | 241d | inbound | No | cash | +12% | +13% | +78% | +90% |
 | AnorMED Inc. | ANOR | Genzyme Corporation | 2006-08-30 | 580 | Phase 3 / pre-approval | +145% | $8.6→$13.5 | 3 | 3 | 48d | inbound | No | cash | -21% | -11% | — | — |
 | Myogen, Inc. | MYOG | Gilead Sciences, Inc. | 2006-10-02 | 2,300.0 | Phase 3 / pre-approval | +50% | $45.0→$52.5 | 6 | 2 | 183d | inbound | No | cash | +21% | -3% | +49% | +323% |
-| Kos Pharmaceuticals Inc. | KOSP | Abbott Laboratories | 2006-11-06 | 3,700 | commercial | — | $60.0→$78.0 | 5 | 3 | 130d | mixed | No | cash | +3% | +33% | -30% | +14% |
+| Kos Pharmaceuticals Inc. | KOSP | Abbott Laboratories | 2006-11-06 | 3,700 | commercial | +60% † | $60.0→$78.0 | 5 | 3 | 130d | mixed | No | cash | +3% | +33% | -30% | +14% |
 | CoTherix, Inc. | CTRX | Actelion US Holding Company | 2006-11-19 | 388.6 | commercial | +21% | $10.0→$13.5 | 4 | 2 | 101d | inbound | No | cash | +34% | — | — | — |
 | Praecis Pharmaceuticals Incorporated | PRCS | SmithKline Beecham Corporati | 2006-12-21 | 54.8 | Phase 1 | +150% | $5.0→$5.0 | 3 | — | — | outbound | No | cash | +113% | +66% | +20% | -44% |
 | New River Pharmaceuticals Inc. | NRPH | Shire plc | 2007-02-20 | 2,371.3 | approved+marketed | +10% | $61.5→$64.0 | 3 | 15 | 48d | mixed | Yes | cash | +5% | +122% | +140% | +386% |
 | MedImmune, Inc. | MEDI | AstraZeneca Biopharmaceutica | 2007-04-23 | 15,600 | commercial | +53% | $50.0→$58.0 | 2 | 8 | 45d | outbound | Yes | cash | +42% | +56% | +53% | +89% |
 | Bioenvision, Inc. | BIVN | Genzyme Corporation | 2007-05-29 | 345.0 | commercial | +50% | $5.2→$5.6 | 2 | 1 | — | inbound | No | cash | +60% | +18% | -12% | -9% |
-| Digene Corporation | DIGE | QIAGEN N.V. | 2007-06-03 | 1,498.3 | commercial | — | $58.0→$61.2 | 3 | 2 | 87d | mixed | No | mixed | +6% | -6% | +18% | +79% |
+| Digene Corporation | DIGE | QIAGEN N.V. | 2007-06-03 | 1,498.3 | commercial | +33% † | $58.0→$61.2 | 3 | 2 | 87d | mixed | No | mixed | +6% | -6% | +18% | +79% |
 | Coley Pharmaceutical Group, Inc. | COLY | Pfizer Inc. | 2007-11-16 | 213.9 | Phase 2/3 | +167% | $6.2→$8.0 | 2 | 2 | 122d | outbound | No | cash | -6% | -62% | -75% | -79% |
 | Natrol, Inc. | NTOL | Plethico Pharmaceuticals Lim | 2007-11-18 | 62.8 | commercial | +94% | $3.5→$4.4 | 4 | 1 | 215d | inbound | No | cash | -17% | -34% | -12% | +82% |
 | Adams Respiratory Therapeutics, Inc. | ARXT | Twickenham Inc. | 2007-12-10 | 2,161.2 | commercial | +37% | $48.0→$60.0 | 3 | 4 | 112d | inbound | No | cash | +11% | +1% | +10% | +3% |
@@ -52,23 +53,23 @@
 | Memory Pharmaceuticals Corp. | MEMY | Hoffmann-La Roche Inc. | 2008-11-25 | 50.2 | Phase 2 | +319% | $0.6→$0.6 | 3 | 1 | 35d | inbound | No | cash | -65% | -78% | -81% | -95% |
 | Indevus Pharmaceuticals, Inc. | IDEV | Endo Pharmaceuticals Holding | 2009-01-05 | 586.4 | approved+marketed | +45% | $6.5→$7.5 | 2 | 1 | 108d | inbound | No | cash+CVR | +11% | +75% | -50% | -54% |
 | Targanta Therapeutics Corporation | TARG | The Medicines Company | 2009-01-12 | 50 | Phase 3 / pre-approval | +96% | $1.8→$2.0 | 4 | 6 | 127d | outbound | No | cash+CVR | -77% | -84% | -88% | — |
-| IDM Pharma, Inc. | IDMI | Takeda America Holdings, Inc | 2009-05-18 | 67.4 | approved+marketed | — | $—→$2.6 | 4 | 3 | 125d | outbound | No | cash | -6% | -9% | -35% | -46% |
+| IDM Pharma, Inc. | IDMI | Takeda America Holdings, Inc | 2009-05-18 | 67.4 | approved+marketed | +43% † | $—→$2.6 | 4 | 3 | 125d | outbound | No | cash | -6% | -9% | -35% | -46% |
 | Cougar Biotechnology, Inc. | CGRB | Johnson & Johnson | 2009-05-21 | 970 | Phase 3 / pre-approval | +18% | $36.0→$43.0 | 7 | 17 | 230d | outbound | Yes | cash | +21% | +87% | +53% | — |
 | Monogram Biosciences, Inc. | MGRM | Laboratory Corporation of Am | 2009-06-23 | 105 | commercial | +151% | $3.0→$5.2 | 5 | 1 | 234d | inbound | No | cash | -30% | -18% | -73% | -82% |
-| Noven Pharmaceuticals Inc. | NOVN | Hisamitsu Pharmaceutical Co. | 2009-07-14 | 361.9 | commercial | — | $14.0→$16.5 | 3 | 1 | 111d | inbound | No | cash | +56% | +62% | +24% | -18% |
-| Avigen, Inc. | AVGN | MediciNova, Inc. | 2009-08-21 | 33.2 | Phase 2 | — | $1.0→$1.2 | 3 | 2 | 255d | inbound | Yes | mixed | +4% | +37% | -62% | -77% |
+| Noven Pharmaceuticals Inc. | NOVN | Hisamitsu Pharmaceutical Co. | 2009-07-14 | 361.9 | commercial | +38% † | $14.0→$16.5 | 3 | 1 | 111d | inbound | No | cash | +56% | +62% | +24% | -18% |
+| Avigen, Inc. | AVGN | MediciNova, Inc. | 2009-08-21 | 33.2 | Phase 2 | -9% † | $1.0→$1.2 | 3 | 2 | 255d | inbound | Yes | mixed | +4% | +37% | -62% | -77% |
 | Sepracor Inc. | SEPR | Dainippon Sumitomo Pharma Co | 2009-09-03 | 2,552.8 | commercial | +28% | $21.5→$23.0 | 3 | 7 | 99d | inbound | No | cash | +13% | +35% | -3% | -34% |
 | Chattem Inc. | CHTT | sanofi-aventis | 2009-12-21 | 1,774.6 | commercial | +34% | $85.0→$93.5 | 3 | 1 | 114d | inbound | No | cash | +8% | +6% | +2% | -7% |
 | OSI Pharmaceuticals Inc. | OSIP | Astellas Pharma Inc. | 2010-03-01 | 4,000 | commercial | +55% | $52.0→$57.5 | 3 | — | 487d | inbound | No | cash | +8% | +11% | +8% | +1% |
 | Penwest Pharmaceuticals Co. | PPCO | Endo Pharmaceuticals Holding | 2010-08-09 | 159.7 | commercial | +19% | $4.0→$5.0 | 7 | 1 | 17d | inbound | Yes | cash | +20% | +68% | +50% | +4% |
 | ZymoGenetics, Inc. | ZGEN | Bristol-Myers Squibb Company | 2010-09-07 | 885 | commercial | +84% | $8.0→$9.8 | 4 | 1 | 127d | inbound | No | cash | +24% | -9% | -12% | -24% |
-| Genzyme Corp | GENZ | sanofi-aventis | 2010-10-04 | 17,600 | commercial | — | $69.0→$74.0 | 2 | 3 | 202d | inbound | Yes | cash+CVR | +34% | +35% | +28% | +10% |
+| Genzyme Corp | GENZ | sanofi-aventis | 2010-10-04 | 17,600 | commercial | +5% † | $69.0→$74.0 | 2 | 3 | 202d | inbound | Yes | cash+CVR | +34% | +35% | +28% | +10% |
 | King Pharmaceuticals, Inc. | KG | Pfizer Inc. | 2010-10-11 | 3,561.9 | commercial | +40% | $11.0→$14.2 | 5 | 5 | 130d | inbound | Yes | cash | +38% | +28% | -1% | +25% |
 | Eurand N.V. | EURX | Axcan Pharma Holding B.V. | 2010-12-01 | 576.2 | commercial | +39% | $11.0→$12.0 | 4 | 1 | 229d | outbound | No | cash | +24% | +43% | -4% | +56% |
 | Cypress Bioscience Inc. | CYPB | Ramius Value and Opportunity | 2010-12-14 | 250.8 | commercial | +32% | $4.0→$6.5 | 4 | — | 148d | inbound | No | cash | +45% | +13% | -10% | -17% |
 | Matrixx Initiatives, Inc. | MTXX | H.I.G. Capital, LLC | 2010-12-14 | 82.2 | commercial | +56% | $6.5→$8.8 | 3 | 1 | 329d | inbound | No | cash | — | — | — | — |
 | Martek Biosciences Corporation | MATK | Koninklijke DSM N.V. | 2010-12-21 | 1,090 | commercial | +35% | $27.0→$31.5 | 3 | 6 | 377d | mixed | No | cash | +1% | +4% | +28% | +10% |
-| Clinical Data, Inc. | CLDA | Forest Laboratories, Inc. | 2011-02-22 | 1,119.3 | approved+marketed | — | $24.0→$30.0 | 3 | 23 | 25d | outbound | Yes | cash+CVR | +100% | +141% | +100% | +263% |
+| Clinical Data, Inc. | CLDA | Forest Laboratories, Inc. | 2011-02-22 | 1,119.3 | approved+marketed | +100% † | $24.0→$30.0 | 3 | 23 | 25d | outbound | Yes | cash+CVR | +100% | +141% | +100% | +263% |
 | Inspire Pharmaceuticals, Inc. | ISPH | Merck & Co., Inc. | 2011-04-05 | 416.5 | commercial | +26% | $4.4→$5.0 | 6 | 3 | 69d | outbound | No | cash | +3% | -36% | -37% | -12% |
 | Icagen, Inc. | ICGN | Pfizer Inc. | 2011-07-20 | 53.1 | Phase 2 | +150% | $4.0→$6.0 | 3 | 3 | 98d | inbound | No | cash | +192% | +198% | +144% | +132% |
 | Anadys Pharmaceuticals, Inc. | ANDS | Hoffmann-La Roche Inc. | 2011-10-17 | 211.6 | Phase 2 | +256% | $3.0→$3.7 | 3 | 12 | 417d | outbound | No | cash | +8% | -17% | -41% | -53% |
@@ -84,7 +85,7 @@
 | Onyx Pharmaceuticals, Inc. | ONXX | Amgen Inc. | 2013-08-25 | 10,600 | commercial | +44% | $120.0→$125.0 | 5 | 7 | 80d | mixed | Yes | cash | +23% | +49% | +59% | +266% |
 | Santarus, Inc. | SNTS | Salix Pharmaceuticals, Ltd. | 2013-11-07 | 2,600 | commercial | +36% | $28.0→$33.0 | 6 | 16 | 140d | inbound | No | cash | — | — | — | — |
 | Cadence Pharmaceuticals Inc | CADX | Mallinckrodt plc | 2014-02-10 | 1,248.6 | commercial | +27% | $14.0→$14.0 | 4 | 2 | 91d | inbound | No | cash | +92% | +80% | +138% | +174% |
-| Chelsea Therapeutics International, Lt | CHTP | H. Lundbeck A/S | 2014-05-08 | 508.3 | approved+marketed | — | $6.4→$6.4 | 2 | 12 | 391d | outbound | No | cash+CVR | +23% | +12% | +198% | +529% |
+| Chelsea Therapeutics International, Lt | CHTP | H. Lundbeck A/S | 2014-05-08 | 508.3 | approved+marketed | +21% † | $6.4→$6.4 | 2 | 12 | 391d | outbound | No | cash+CVR | +23% | +12% | +198% | +529% |
 | Idenix Pharmaceuticals, Inc. | IDIX | Merck & Co., Inc. | 2014-06-09 | 3,708.8 | Phase 1/2 | +239% | $7.2→$24.5 | 7 | 4 | 191d | inbound | Yes | cash | +41% | +6% | +103% | -24% |
 | Cadista Holdings Inc. | CADI | Jubilant Pharma Limited | 2014-08-01 | 188.5 | commercial | — | $1.2→$1.8 | 3 | 1 | — | inbound | No | cash | — | — | — | — |
 | InterMune, Inc. | ITMN | Roche Holdings, Inc. | 2014-08-24 | 8,765 | Phase 3 / pre-approval | +63% | $57.0→$74.0 | 3 | 4 | 28d | inbound | Yes | cash | +35% | +291% | +272% | +577% |
@@ -93,11 +94,11 @@
 | Allergan Inc. | AGN | Actavis plc | 2014-11-16 | 66,000 | commercial | +10% | $153.0→$219.0 | 4 | 2 | 209d | mixed | Yes | mixed | +26% | +24% | +106% | +124% |
 | Avanir Pharmaceuticals, Inc. | AVNR | Otsuka Pharmaceutical Co., L | 2014-12-02 | 3,294.8 | commercial | +48% | $15.0→$17.0 | 3 | 4 | 567d | inbound | Yes | cash | +140% | +183% | +236% | +480% |
 | Cubist Pharmaceuticals Inc. | CBST | Merck & Co., Inc. | 2014-12-08 | 7,794.9 | commercial | +37% | $88.0→$102.0 | 3 | 4 | 62d | inbound | Yes | cash | -9% | -8% | +10% | +75% |
-| NPS Pharmaceuticals, Inc. | NPSP | Shire plc | 2015-01-11 | 5,200 | commercial | — | $41.0→$46.0 | 3 | 3 | 66d | inbound | Yes | cash | -28% | +17% | +16% | +372% |
-| Salix Pharmaceuticals Ltd | SLXP | Valeant Pharmaceuticals Inte | 2015-02-22 | 11,300 | commercial | — | $150.0→$173.0 | 7 | 7 | 470d | mixed | Yes | cash | +53% | -1% | +50% | +220% |
-| Auspex Pharmaceuticals, Inc. | ASPX | Teva Pharmaceutical Industri | 2015-03-30 | 3,500 | Phase 3 / pre-approval | — | $85.0→$101.0 | 3 | 6 | 74d | inbound | No | cash | +34% | +185% | +134% | — |
+| NPS Pharmaceuticals, Inc. | NPSP | Shire plc | 2015-01-11 | 5,200 | commercial | +47% † | $41.0→$46.0 | 3 | 3 | 66d | inbound | Yes | cash | -28% | +17% | +16% | +372% |
+| Salix Pharmaceuticals Ltd | SLXP | Valeant Pharmaceuticals Inte | 2015-02-22 | 11,300 | commercial | +37% † | $150.0→$173.0 | 7 | 7 | 470d | mixed | Yes | cash | +53% | -1% | +50% | +220% |
+| Auspex Pharmaceuticals, Inc. | ASPX | Teva Pharmaceutical Industri | 2015-03-30 | 3,500 | Phase 3 / pre-approval | +50% † | $85.0→$101.0 | 3 | 6 | 74d | inbound | No | cash | +34% | +185% | +134% | — |
 | Cellular Dynamics International, Inc. | ICEL | FUJIFILM Holdings Corporatio | 2015-03-30 | 260.9 | commercial | +108% | $13.0→$16.5 | 5 | 6 | 294d | outbound | No | cash | +24% | +22% | -43% | — |
-| Hyperion Therapeutics Inc | HPTX | Horizon Pharma plc | 2015-03-30 | 1,100 | commercial | — | $30.0→$46.0 | 5 | 4 | 166d | inbound | Yes | cash | +55% | +109% | +88% | +86% |
+| Hyperion Therapeutics Inc | HPTX | Horizon Pharma plc | 2015-03-30 | 1,100 | commercial | +56% † | $30.0→$46.0 | 5 | 4 | 166d | inbound | Yes | cash | +55% | +109% | +88% | +86% |
 | Perrigo Company plc | PRGO | Mylan N.V. | 2015-04-08 | 34,800.0 | commercial | +21% | $205.0→$232.2 | 3 | 1 | 2d | inbound | No | mixed | — | — | — | — |
 | Depomed, Inc. | ASRT | Horizon Pharma plc | 2015-07-07 | 1,662.5 | commercial | +42% | $29.2→$33.0 | 2 | 1 | — | inbound | No | stock | -7% | +30% | +47% | +239% |
 | Receptos, Inc. | RCPT | Celgene Corporation | 2015-07-14 | 7,330 | Phase 3 / pre-approval | +92% | $191.1→$232.0 | 5 | 3 | 701d | mixed | Yes | cash | +20% | +86% | +480% | — |
@@ -117,7 +118,7 @@
 | Vitae Pharmaceuticals, Inc. | VTAE | Allergan plc | 2016-09-14 | 639 | Phase 2 | +159% | $20.5→$21.0 | 2 | 1 | 57d | inbound | No | cash | -21% | +69% | -44% | +1% |
 | Tobira Therapeutics, Inc. | TBRA | Allergan plc | 2016-09-20 | 1,472.6 | Phase 2b | +518% | $16.5→$28.4 | 9 | 11 | 90d | mixed | No | cash+CVR | -62% | -45% | -66% | -56% |
 | ARIAD Pharmaceuticals Inc. | ARIA | Takeda Pharmaceutical Compan | 2017-01-09 | 5,200 | commercial | +75% | $20.0→$24.0 | 3 | 4 | 41d | inbound | Yes | cash | +8% | +55% | +158% | +120% |
-| CoLucid Pharmaceuticals, Inc. | CLCD | Eli Lilly and Company | 2017-01-18 | 957.7 | Phase 3 | — | $42.7→$46.5 | 3 | 9 | 134d | inbound | No | cash | +36% | +440% | +779% | +444% |
+| CoLucid Pharmaceuticals, Inc. | CLCD | Eli Lilly and Company | 2017-01-18 | 957.7 | Phase 3 | +29% † | $42.7→$46.5 | 3 | 9 | 134d | inbound | No | cash | +36% | +440% | +779% | +444% |
 | Nabriva Therapeutics AG | NBRV | Nabriva Therapeutics plc | 2017-04-18 | 230.6 | Phase 3 | — | — | — | — | — | unknown | No | stock | -8% | +132% | +49% | — |
 | Patheon N.V. | PTHN | Thermo Fisher Scientific Inc | 2017-05-15 | 7,200 | commercial | +35% | $33.0→$35.0 | 5 | 2 | 164d | mixed | No | cash | +35% | +35% | +38% | +38% |
 | Kite Pharma, Inc. | KITE | Gilead Sciences, Inc. | 2017-08-28 | 11,900 | Phase 3 / pre-approval | +29% | $127.0→$180.0 | 4 | 1 | 238d | inbound | Yes | cash | +90% | +164% | +137% | +158% |
@@ -132,7 +133,7 @@
 | Ablynx NV | ABLX | Sanofi | 2018-01-29 | — | Phase 3 / pre-approval | +112% | $26.8→$45.0 | 3 | 9 | 22d | inbound | No | cash | — | — | — | — |
 | AveXis, Inc. | AVXS | Novartis AG | 2018-04-09 | 8,700 | Phase 3 / pre-approval | +88% | $112.0→$218.0 | 7 | 3 | 49d | inbound | No | cash | -1% | +11% | +67% | +393% |
 | ARMO BioSciences, Inc. | ARMO | Eli Lilly and Company | 2018-05-10 | 1,520.3 | Phase 3 / pre-approval | +78% | $48.0→$50.0 | 3 | 4 | 51d | outbound | No | cash | -27% | — | — | — |
-| Juniper Pharmaceuticals, Inc. | JNP | Catalent Pharma Solutions, I | 2018-07-03 | 130 | approved+marketed | — | $8.2→$11.5 | — | 92 | 160d | mixed | No | cash | -16% | +63% | +72% | +10% |
+| Juniper Pharmaceuticals, Inc. | JNP | Catalent Pharma Solutions, I | 2018-07-03 | 130 | approved+marketed | +29% † | $8.2→$11.5 | — | 92 | 160d | mixed | No | cash | -16% | +63% | +72% | +10% |
 | TESARO, Inc. | TSRO | GlaxoSmithKline LLC | 2018-12-03 | 5,100 | commercial | +110% | $66.0→$75.0 | 3 | 3 | 176d | mixed | No | cash | +43% | -1% | -46% | -64% |
 | Loxo Oncology, Inc. | LOXO | Eli Lilly and Company | 2019-01-07 | 8,000 | approved+marketed | +68% | $230.0→$235.0 | 2 | 1 | 26d | inbound | No | cash | -12% | -26% | +64% | +266% |
 | Immune Design Corp. | IMDZ | Merck Sharp & Dohme Corp. | 2019-02-21 | 283.3 | Phase 2 | +312% | $5.8→$5.8 | 5 | 1 | 122d | inbound | No | cash | +2% | -57% | -56% | -74% |
@@ -140,14 +141,14 @@
 | Osiris Therapeutics, Inc. | OSIR | Smith & Nephew plc | 2019-03-12 | 660.0 | commercial | +37% | $17.5→$19.0 | 5 | 2 | 246d | inbound | No | cash | +27% | +40% | +17% | +229% |
 | Array BioPharma Inc. | ARRY | Pfizer Inc. | 2019-06-17 | 10,710.2 | commercial | +63% | $44.0→$48.0 | 2 | 3 | 85d | mixed | No | cash | — | — | — | — |
 | Alder BioPharmaceuticals, Inc. | ALDR | Lundbeck LLC | 2019-09-16 | 1,950 | Phase 3 / pre-approval | +79% | $14.0→$18.0 | 3 | 1 | 250d | mixed | No | cash+CVR | -16% | -26% | -45% | -7% |
-| Dova Pharmaceuticals, Inc. | DOVA | Swedish Orphan Biovitrum AB  | 2019-09-30 | 868 | commercial | — | $23.0→$29.0 | 2 | 5 | 47d | inbound | No | cash+CVR | +34% | +43% | +197% | -28% |
-| The Medicines Company | MDCO | Novartis AG | 2019-11-24 | 9,700 | Phase 3 / pre-approval | — | $74.0→$90.0 | 4 | 12 | 87d | mixed | Yes | cash | +64% | +55% | +305% | +172% |
+| Dova Pharmaceuticals, Inc. | DOVA | Swedish Orphan Biovitrum AB  | 2019-09-30 | 868 | commercial | +84% † | $23.0→$29.0 | 2 | 5 | 47d | inbound | No | cash+CVR | +34% | +43% | +197% | -28% |
+| The Medicines Company | MDCO | Novartis AG | 2019-11-24 | 9,700 | Phase 3 / pre-approval | +49% † | $74.0→$90.0 | 4 | 12 | 87d | mixed | Yes | cash | +64% | +55% | +305% | +172% |
 | Audentes Therapeutics, Inc. | BOLD | Astellas Pharma Inc. | 2019-12-02 | 3,000.0 | Phase 1/2 | +110% | $50.0→$60.0 | 5 | 4 | 194d | inbound | No | cash | +3% | -24% | +15% | +16% |
 | Synthorx, Inc. | THOR | Sanofi | 2019-12-08 | 2,206.1 | Phase 1 | +172% | $36.0→$70.0 | 8 | 4 | 12d | mixed | No | cash | +34% | +102% | +98% | — |
 | ArQule, Inc. | ARQL | Merck Sharp & Dohme Corp. | 2019-12-09 | 2,417.5 | Phase 1 | +107% | $18.0→$20.0 | 3 | 1 | 162d | inbound | Yes | cash | +53% | +93% | +227% | +73% |
-| Dermira, Inc. | DERM | Eli Lilly and Company | 2020-01-10 | 1,025.5 | commercial | — | $13.0→$18.8 | 3 | 12 | 134d | outbound | Yes | cash | — | — | — | — |
+| Dermira, Inc. | DERM | Eli Lilly and Company | 2020-01-10 | 1,025.5 | commercial | +48% † | $13.0→$18.8 | 3 | 12 | 134d | outbound | Yes | cash | — | — | — | — |
 | Forty Seven, Inc. | FTSV | Gilead Sciences, Inc. | 2020-03-02 | 4,900 | Phase 2 | +94% | $57.5→$95.5 | 6 | 4 | 55d | inbound | No | cash | +302% | +677% | +234% | — |
-| QIAGEN N.V. | QGEN | Thermo Fisher Scientific Inc | 2020-03-03 | — | approved+marketed | — | $39.0→$39.0 | — | — | 111d | inbound | Yes | cash | — | — | — | — |
+| QIAGEN N.V. | QGEN | Thermo Fisher Scientific Inc | 2020-03-03 | — | approved+marketed | +25% † | $39.0→$39.0 | — | — | 111d | inbound | Yes | cash | — | — | — | — |
 | Stemline Therapeutics Inc. | STML | Berlin-Chemie AG | 2020-05-04 | 677 | commercial | +142% | $10.0→$11.5 | 4 | 2 | 334d | inbound | No | cash+CVR | -13% | -55% | -69% | -75% |
 | Portola Pharmaceuticals, Inc. | PTLA | Alexion Pharmaceuticals, Inc | 2020-05-05 | 1,410 | commercial | +156% | $16.0→$18.0 | 3 | 1 | 251d | inbound | No | cash | -46% | -77% | -81% | -83% |
 | Tetraphase Pharmaceuticals, Inc. | TTPH | La Jolla Pharmaceutical Comp | 2020-06-24 | 59.0 | commercial | +52% | $1.2→$2.0 | 21 | 12 | 54d | inbound | Yes | cash+CVR | +119% | -13% | -70% | -96% |
@@ -172,36 +173,36 @@
 | Zogenix, Inc. | ZGNX | UCB S.A. | 2022-01-19 | 1,900 | approved+marketed | +66% | $20.5→$26.0 | 5 | 3 | 183d | inbound | No | cash+CVR | +80% | +63% | +39% | +15% |
 | BioDelivery Sciences International Inc | BDSI | Collegium Pharmaceuticals In | 2022-02-14 | 568.6 | commercial | +54% | $4.6→$5.6 | 4 | 4 | 54d | inbound | No | cash | +58% | +105% | +27% | +6% |
 | Checkmate Pharmaceuticals, Inc. | CMPI | Regeneron Pharmaceuticals, I | 2022-04-19 | 250 | Phase 2 | +336% | $7.5→$10.5 | 6 | 1 | 503d | inbound | No | cash | +7% | -38% | -62% | — |
-| Entasis Therapeutics Holdings Inc. | ETTX | Innoviva, Inc. | 2022-05-23 | 113 | Phase 3 / pre-approval | — | $1.8→$2.2 | 3 | 34 | 111d | inbound | Yes | cash | +16% | +16% | -12% | -38% |
-| TherapeuticsMD, Inc. | TXMD | EW Healthcare Partners | 2022-05-31 | 88.5 | commercial | — | $10.0→$10.0 | 4 | 83 | 134d | outbound | No | cash | — | — | — | — |
+| Entasis Therapeutics Holdings Inc. | ETTX | Innoviva, Inc. | 2022-05-23 | 113 | Phase 3 / pre-approval | +17% † | $1.8→$2.2 | 3 | 34 | 111d | inbound | Yes | cash | +16% | +16% | -12% | -38% |
+| TherapeuticsMD, Inc. | TXMD | EW Healthcare Partners | 2022-05-31 | 88.5 | commercial | +367% † | $10.0→$10.0 | 4 | 83 | 134d | outbound | No | cash | — | — | — | — |
 | Turning Point Therapeutics, Inc. | TPTX | Bristol-Myers Squibb Company | 2022-06-03 | 4,100 | Registrational (Phase 1/ | +122% | $58.0→$76.0 | 4 | 3 | 141d | mixed | No | cash | +31% | +1% | -44% | -43% |
 | Radius Health, Inc. | RDUS | Gurnet Point Capital, LLC an | 2022-06-23 | 523.7 | commercial | +45% | $9.0→$11.2 | 4 | 15 | 148d | outbound | No | cash+CVR | +19% | +46% | -53% | -28% |
 | Epizyme, Inc. | EPZM | Ipsen Pharma SAS | 2022-06-27 | 244.1 | commercial | +53% | $1.1→$1.4 | 5 | 2 | 180d | inbound | No | cash+CVR | — | — | — | — |
 | La Jolla Pharmaceutical Company | LJPC | Innoviva, Inc. | 2022-07-11 | 155.3 | commercial | +84% | $4.9→$6.2 | 8 | 4 | 157d | mixed | No | cash | -20% | -25% | -20% | -28% |
 | Forma Therapeutics Holdings, Inc. | FMTX | Novo Nordisk A/S | 2022-09-01 | 1,100 | Phase 2/3 | +52% | $8.2→$20.0 | 5 | 4 | 607d | inbound | No | cash | +116% | +37% | -47% | -68% |
 | LogicBio Therapeutics, Inc. | LOGC | Alexion Pharmaceuticals, Inc | 2022-10-03 | 68.2 | Phase 1/2 | +660% | $1.6→$2.1 | 4 | 2 | 360d | inbound | No | cash | -68% | -59% | -86% | -97% |
-| Akouos, Inc. | AKUS | Eli Lilly and Company | 2022-10-18 | 487 | Phase 1/2 | — | $9.0→$12.5 | 5 | 4 | 237d | inbound | No | cash+CVR | +125% | +80% | -26% | -62% |
+| Akouos, Inc. | AKUS | Eli Lilly and Company | 2022-10-18 | 487 | Phase 1/2 | +142% † | $9.0→$12.5 | 5 | 4 | 237d | inbound | No | cash+CVR | +125% | +80% | -26% | -62% |
 | Applied Genetic Technologies Corporati | AGTC | Syncona Limited | 2022-10-24 | 73.0 | Phase 1/2 | +42% | $0.3→$1.1 | 4 | 2 | 125d | outbound | No | mixed | -38% | -76% | -91% | -95% |
 | Oyster Point Pharma, Inc. | OYST | Viatris Inc. | 2022-11-07 | 298.8 | commercial | +32% | $10.0→$11.0 | 2 | 2 | 137d | mixed | No | cash+CVR | +6% | +41% | -41% | -66% |
 | Imago BioSciences, Inc. | IMGO | Merck Sharp & Dohme LLC | 2022-11-21 | 1,350 | Phase 2 | +107% | $28.0→$36.0 | 4 | 3 | 59d | mixed | No | cash | -5% | +24% | -27% | — |
 | Albireo Pharma, Inc. | ALBO | Ipsen S.A. | 2023-01-09 | 1,084.9 | commercial | +84% | $31.0→$65.0 | 9 | 4 | 328d | mixed | No | cash | +6% | -7% | -13% | -36% |
-| CinCor Pharma, Inc. | CINC | AstraZeneca Finance and Hold | 2023-01-09 | 1,800 | Phase 2 | — | $22.0→$36.0 | 8 | 3 | 749d | inbound | No | cash+CVR | -54% | -66% | -26% | — |
+| CinCor Pharma, Inc. | CINC | AstraZeneca Finance and Hold | 2023-01-09 | 1,800 | Phase 2 | +118% † | $22.0→$36.0 | 8 | 3 | 749d | inbound | No | cash+CVR | -54% | -66% | -26% | — |
 | Concert Pharmaceuticals, Inc. | CNCE | Sun Pharmaceutical Industrie | 2023-01-19 | 576.0 | Phase 3 / pre-approval | +14% | $7.0→$8.0 | 2 | 1 | 191d | outbound | No | cash+CVR | +16% | +47% | +124% | -35% |
-| Chembio Diagnostics, Inc. | CEMI | Biosynex SA | 2023-01-31 | 16.5 | commercial | — | $0.4→$0.5 | 4 | 80 | — | outbound | — | cash | — | — | — | — |
+| Chembio Diagnostics, Inc. | CEMI | Biosynex SA | 2023-01-31 | 16.5 | commercial | +105% † | $0.4→$0.5 | 4 | 80 | — | outbound | — | cash | — | — | — | — |
 | Provention Bio, Inc. | PRVB | Sanofi S.A. | 2023-03-13 | 2,900 | approved+marketed | +273% | $21.0→$25.0 | 2 | 1 | 466d | inbound | No | cash | -24% | +33% | +3% | — |
-| Jounce Therapeutics, Inc. | JNCE | Concentra Biosciences, LLC | 2023-03-27 | 97.4 | Phase 2 | — | $1.8→$1.9 | 2 | — | — | inbound | No | cash+CVR | — | — | — | — |
+| Jounce Therapeutics, Inc. | JNCE | Concentra Biosciences, LLC | 2023-03-27 | 97.4 | Phase 2 | +36% † | $1.8→$1.9 | 2 | — | — | inbound | No | cash+CVR | — | — | — | — |
 | Satsuma Pharmaceuticals, Inc. | STSA | Shin Nippon Biomedical Labor | 2023-04-16 | 27.7 | NDA accepted / pre-appro | +38% | $0.9→$0.9 | 4 | 2 | 130d | outbound | No | cash+CVR | -38% | -89% | -83% | -87% |
 | CTI BioPharma Corp. | CTIC | Swedish Orphan Biovitrum AB  | 2023-05-10 | 1,700 | commercial | +89% | $8.0→$9.1 | 5 | 4 | 160d | mixed | No | cash | -7% | -18% | +17% | +125% |
 | VectivBio Holding AG | VECT | Ironwood Pharmaceuticals, In | 2023-05-22 | 1,067.7 | Phase 3 | +43% | $14.0→$17.0 | 4 | 2 | 61d | inbound | No | cash | +37% | +40% | +82% | -20% |
 | GreenLight Biosciences Holdings, PBC | GRNA | Fall Line Capital, LLC | 2023-05-30 | 45.5 | pre-commercial | +50% | $0.6→$0.6 | 3 | 3 | 95d | inbound | No | cash | -65% | -85% | -98% | — |
 | Sigilon Therapeutics, Inc. | SGTX | Eli Lilly and Company | 2023-06-29 | 309.6 | pre-clinical | +282% | $—→$14.9 | 3 | 9 | 288d | outbound | No | cash | -68% | -14% | -61% | -97% |
 | Pardes Biosciences, Inc. | PRDS | MediPacific, Inc. | 2023-07-17 | 132.1 | Phase 2 | +15% | $1.9→$2.1 | 4 | 10 | 87d | outbound | No | cash+CVR | +12% | -8% | -45% | -81% |
-| Decibel Therapeutics, Inc. | DBTX | Regeneron Pharmaceuticals, I | 2023-08-09 | 109 | Phase 1/2 | — | $3.2→$6.5 | 7 | 5 | 131d | inbound | No | cash+CVR | +9% | -29% | -39% | -59% |
+| Decibel Therapeutics, Inc. | DBTX | Regeneron Pharmaceuticals, I | 2023-08-09 | 109 | Phase 1/2 | +14% † | $3.2→$6.5 | 7 | 5 | 131d | inbound | No | cash+CVR | +9% | -29% | -39% | -59% |
 | Thorne HealthTech, Inc. | THRN | L Catterton | 2023-08-28 | 680 | commercial | +113% | $7.0→$10.2 | 7 | 38 | 263d | inbound | No | cash | +65% | +66% | +55% | -2% |
 | Intercept Pharmaceuticals, Inc. | ICPT | Alfasigma S.p.A. | 2023-09-26 | 794.5 | commercial | +82% | $12.0→$19.0 | 8 | 7 | 95d | inbound | No | cash | -11% | -22% | -31% | -31% |
 | POINT Biopharma Global Inc. | PNT | Eli Lilly and Company | 2023-10-03 | 1,400.0 | Phase 3 / pre-approval | +87% | $12.0→$13.0 | 4 | 3 | 110d | mixed | No | cash | -27% | -36% | -14% | -8% |
 | Miromatrix Medical Inc. | MIRO | United Therapeutics Corporat | 2023-10-30 | 91 | preclinical | +381% | $2.8→$5.0 | 3 | 2 | 104d | outbound | No | cash+CVR | -24% | -15% | -74% | -87% |
-| Icosavax, Inc. | ICVX | AstraZeneca Finance and Hold | 2023-12-12 | 1,016.1 | Phase 2 | — | $12.0→$15.0 | 4 | 13 | 172d | outbound | No | cash+CVR | +43% | +104% | +176% | -36% |
+| Icosavax, Inc. | ICVX | AstraZeneca Finance and Hold | 2023-12-12 | 1,016.1 | Phase 2 | +119% † | $12.0→$15.0 | 4 | 13 | 172d | outbound | No | cash+CVR | +43% | +104% | +176% | -36% |
 | Theseus Pharmaceuticals, Inc. | THRX | Concentra Biosciences, LLC | 2023-12-22 | 180.8 | Phase 3 / pre-approval | +82% | $3.8→$4.0 | 5 | 71 | 211d | outbound | Yes | cash+CVR | +91% | +53% | -24% | -64% |
 | RayzeBio, Inc. | RYZB | Bristol-Myers Squibb Company | 2023-12-26 | 4,100 | Phase 3 / pre-approval | +104% | $36.0→$62.5 | 4 | 3 | 50d | inbound | No | cash | +37% | — | — | — |
 | MorphoSys AG | MOR | Novartis BidCo AG | 2024-02-05 | 2,900 | Phase 3 / pre-approval | +89% | $68.0→$68.0 | 1 | 2 | 70d | unknown | No | cash | +63% | +47% | +185% | +131% |
@@ -214,40 +215,40 @@
 | Calliditas Therapeutics AB | CALT | Asahi Kasei Corporation | 2024-05-28 | — | commercial | +83% | $179.0→$208.0 | 4 | 4 | 411d | inbound | No | cash | +5% | +12% | +26% | +17% |
 | Morphic Holding, Inc. | MORF | Eli Lilly and Company | 2024-07-08 | 3,200.0 | Phase 2 | +79% | $46.0→$57.0 | 4 | 3 | 97d | inbound | No | cash | — | — | — | — |
 | G1 Therapeutics, Inc. | GTHX | Pharmacosmos A/S | 2024-08-07 | 405 | commercial | +81% | $2.2→$7.2 | 10 | 8 | 581d | mixed | No | cash | +80% | +172% | +230% | -44% |
-| Revance Therapeutics, Inc. | RVNC | Crown Laboratories, Inc. | 2024-08-12 | 382 | commercial | — | $2.2→$9.2 | 10 | 13 | 272d | inbound | No | cash | +6% | -40% | -81% | -84% |
+| Revance Therapeutics, Inc. | RVNC | Crown Laboratories, Inc. | 2024-08-12 | 382 | commercial | +2% † | $2.2→$9.2 | 10 | 13 | 272d | inbound | No | cash | +6% | -40% | -81% | -84% |
 | Longboard Pharmaceuticals, Inc. | LBPH | Lundbeck LLC | 2024-10-14 | 2,600 | Phase 3 / pre-approval | +54% | $29.0→$60.0 | 9 | 2 | 314d | inbound | No | cash | +6% | +103% | +674% | +1163% |
 | Lumos Pharma, Inc. | LUMO | Double Point Ventures LLC | 2024-10-23 | 38.0 | Phase 3 / pre-approval | +8% | $2.8→$4.2 | 5 | 3 | 293d | inbound | No | cash+CVR | +21% | +76% | +26% | -56% |
 | Poseida Therapeutics, Inc. | PSTV | Roche Holdings, Inc. | 2024-11-26 | 1,500.0 | Phase 1/Phase 2 | +215% | $5.8→$9.0 | 5 | 3 | 188d | inbound | No | cash+CVR | +220% | +307% | -35% | +205% |
 | Marinus Pharmaceuticals, Inc. | MRNS | Immedica Pharma AB | 2024-12-30 | 32.3 | commercial | +49% | $0.5→$0.6 | 2 | 10 | — | outbound | No | cash | -80% | -68% | -97% | -92% |
-| bluebird bio, Inc. | BLUE | Beacon Parent Holdings, L.P. | 2025-02-21 | 95.9 | approved+marketed | — | $3.0→$9.8 | 5 | 3 | 100d | outbound | No | cash+CVR | -44% | +4% | +198% | -20% |
+| bluebird bio, Inc. | BLUE | Beacon Parent Holdings, L.P. | 2025-02-21 | 95.9 | approved+marketed | -62% † | $3.0→$9.8 | 5 | 3 | 100d | outbound | No | cash+CVR | -44% | +4% | +198% | -20% |
 | Chimerix, Inc. | CMRX | Jazz Pharmaceuticals Public  | 2025-03-05 | 802.6 | Phase 3 / pre-approval | +70% | $5.5→$8.6 | 5 | 8 | 82d | inbound | Yes | cash | +532% | +497% | +349% | +286% |
 | 2seventy bio, Inc. | TSVT | Bristol-Myers Squibb Company | 2025-03-10 | 264.6 | commercial | +88% | $4.8→$5.2 | 4 | 2 | 10d | outbound | No | cash | -19% | -44% | -44% | -73% |
 | Allakos Inc. | ALLK | Concentra Biosciences, LLC | 2025-04-02 | 29.8 | Phase 1 | +50% | $0.3→$0.3 | 2 | 42 | 66d | outbound | Yes | cash | -80% | -67% | -81% | -95% |
 | Regulus Therapeutics Inc. | RGLS | Novartis AG | 2025-04-30 | 529.3 | Phase 1 | +108% | $2.5→$7.0 | 8 | 5 | 295d | outbound | No | cash+CVR | +176% | +85% | +4% | +96% |
-| Kronos Bio, Inc. | KRON | Concentra Biosciences, LLC | 2025-05-01 | 34.8 | Phase 1/2 (discontinued  | — | $0.9→$0.6 | 2 | 25 | 37d | outbound | No | cash+CVR | -12% | -13% | -14% | -56% |
+| Kronos Bio, Inc. | KRON | Concentra Biosciences, LLC | 2025-05-01 | 34.8 | Phase 1/2 (discontinued  | -30% † | $0.9→$0.6 | 2 | 25 | 37d | outbound | No | cash+CVR | -12% | -13% | -14% | -56% |
 | Inozyme Pharma, Inc. | INZY | BioMarin Pharmaceutical Inc. | 2025-05-16 | 259.7 | Phase 3 / pre-approval | +248% | $1.8→$4.0 | 5 | 2 | 373d | mixed | No | cash | -16% | -63% | -75% | -82% |
 | Blueprint Medicines Corporation | BPMC | Sanofi | 2025-06-02 | 9,100 | commercial | +27% | $124.0→$135.0 | 3 | 2 | 190d | outbound | No | cash+CVR | +5% | +6% | -4% | +73% |
 | Elevation Oncology, Inc. | ELEV | Concentra Biosciences, LLC | 2025-06-09 | 21.3 | preclinical | +12% | $0.4→$0.4 | 3 | 23 | 46d | outbound | No | cash+CVR | -37% | -47% | -91% | -78% |
 | CureVac N.V. | CVAC | BioNTech SE | 2025-06-12 | 1,250.0 | Clinical/Pre-clinical | +111% | $—→$5.5 | 3 | 1 | 106d | mixed | No | stock | +71% | +39% | +46% | -46% |
-| Verve Therapeutics, Inc. | VERV | Eli Lilly and Company | 2025-06-17 | 1,010 | Phase 1b | — | $10.0→$10.5 | 3 | 7 | 213d | inbound | Yes | cash+CVR | +16% | +8% | -55% | -67% |
-| Turnstone Biologics Corp. | TSBX | XOMA Royalty Corporation | 2025-06-27 | 7.9 | Phase 1 (Discontinued) | — | $—→$0.3 | 3 | 3 | 72d | outbound | No | cash+CVR | -3% | -15% | -87% | -97% |
+| Verve Therapeutics, Inc. | VERV | Eli Lilly and Company | 2025-06-17 | 1,010 | Phase 1b | +127% † | $10.0→$10.5 | 3 | 7 | 213d | inbound | Yes | cash+CVR | +16% | +8% | -55% | -67% |
+| Turnstone Biologics Corp. | TSBX | XOMA Royalty Corporation | 2025-06-27 | 7.9 | Phase 1 (Discontinued) | +3% † | $—→$0.3 | 3 | 3 | 72d | outbound | No | cash+CVR | -3% | -15% | -87% | -97% |
 | IGM Biosciences, Inc. | IGMS | Concentra Biosciences, LLC | 2025-07-01 | 78.0 | clinical | +15% | $1.2→$1.2 | 3 | 6 | 25d | outbound | No | cash+CVR | -15% | -84% | -94% | -89% |
-| CARGO Therapeutics, Inc. | CRGX | Concentra Biosciences, LLC | 2025-07-08 | 213.5 | Phase 2 | — | $4.4→$4.5 | 3 | 19 | 133d | outbound | No | cash+CVR | -2% | -69% | -72% | — |
+| CARGO Therapeutics, Inc. | CRGX | Concentra Biosciences, LLC | 2025-07-08 | 213.5 | Phase 2 | -8% † | $4.4→$4.5 | 3 | 19 | 133d | outbound | No | cash+CVR | -2% | -69% | -72% | — |
 | iTeos Therapeutics, Inc. | ITOS | Concentra Biosciences, LLC | 2025-07-21 | 465.0 | Phase 2 | +18% | $8.5→$10.4 | 5 | 3 | 139d | outbound | No | cash+CVR | +58% | +28% | -35% | -26% |
 | DURECT Corporation | DRRX | Bausch Health Americas, Inc. | 2025-07-29 | 62.5 | Phase 3 / pre-approval | +217% | $0.8→$2.3 | 6 | 1 | 550d | outbound | No | cash+CVR | -5% | -26% | -66% | -83% |
-| HilleVax, Inc. | HLVX | XOMA Royalty Corporation | 2025-08-04 | 103.0 | Phase 2b (Discontinued) | — | $—→$2.3 | 2 | 33 | 306d | outbound | No | cash+CVR | -2% | +7% | +17% | -86% |
-| LAVA Therapeutics N.V. | LVTX | XOMA Royalty Corporation | 2025-08-04 | 27.4 | Phase 1 | — | $1.0→$1.2 | 2 | — | 174d | outbound | No | mixed | +11% | +48% | -28% | -13% |
+| HilleVax, Inc. | HLVX | XOMA Royalty Corporation | 2025-08-04 | 103.0 | Phase 2b (Discontinued) | -5% † | $—→$2.3 | 2 | 33 | 306d | outbound | No | cash+CVR | -2% | +7% | +17% | -86% |
+| LAVA Therapeutics N.V. | LVTX | XOMA Royalty Corporation | 2025-08-04 | 27.4 | Phase 1 | -21% † | $1.0→$1.2 | 2 | — | 174d | outbound | No | mixed | +11% | +48% | -28% | -13% |
 | Y-mAbs Therapeutics, Inc. | YMAB | SERB Pharmaceuticals (via Pe | 2025-08-05 | 413 | commercial | +105% | $7.8→$8.6 | 5 | 2 | 207d | inbound | — | cash | -63% | -51% | -69% | -18% |
-| scPharmaceuticals Inc. | SCPH | MannKind Corporation | 2025-08-25 | 287.6 | commercial | — | $4.5→$5.3 | 6 | 3 | 33d | mixed | No | cash+CVR | +75% | +49% | -7% | -35% |
+| scPharmaceuticals Inc. | SCPH | MannKind Corporation | 2025-08-25 | 287.6 | commercial | -4% † | $4.5→$5.3 | 6 | 3 | 33d | mixed | No | cash+CVR | +75% | +49% | -7% | -35% |
 | Tourmaline Bio, Inc. | TRML | Novartis AG | 2025-09-09 | 1,238.4 | Phase 2 / Phase 3 ready | +59% | $28.0→$48.0 | 8 | 12 | 217d | inbound | No | cash | +39% | +86% | +74% | +873% |
 | 89bio, Inc. | ETNB | Roche Holdings, Inc. | 2025-09-18 | 2,255.7 | Phase 3 / pre-approval | +79% | $13.0→$14.5 | 4 | 1 | — | outbound | No | cash+CVR | — | — | — | — |
 | Merus N.V. | MRUS | Genmab Holding II B.V. | 2025-09-29 | 7,356.8 | commercial | +41% | $81.0→$97.0 | 6 | 4 | 52d | inbound | No | cash | +30% | +54% | +44% | +215% |
-| Adverum Biotechnologies, Inc. | ADVM | Eli Lilly and Company | 2025-10-24 | 275.3 | Phase 3 / pre-approval | — | $4.1→$3.6 | 3 | 30 | 405d | mixed | No | cash+CVR | -40% | -54% | -44% | +328% |
+| Adverum Biotechnologies, Inc. | ADVM | Eli Lilly and Company | 2025-10-24 | 275.3 | Phase 3 / pre-approval | -21% † | $4.1→$3.6 | 3 | 30 | 405d | mixed | No | cash+CVR | -40% | -54% | -44% | +328% |
 | Evoke Pharma, Inc. | EVOK | QOL Medical, LLC | 2025-11-04 | 18.9 | commercial | +140% | $8.2→$12.0 | 7 | 3 | 279d | outbound | No | cash | +10% | +67% | -11% | +312% |
 | Mersana Therapeutics, Inc. | MRSN | Day One Biopharmaceuticals,  | 2025-11-13 | 129.0 | Phase 1 | +182% | $12.0→$25.0 | 3 | 32 | 246d | outbound | No | cash+CVR | — | — | — | — |
 | Cidara Therapeutics, Inc. | CDTX | Merck Sharp & Dohme LLC | 2025-11-14 | 7,000 | Phase 3 / pre-approval | +109% | $118→$221.5 | 12 | 7 | 368d | mixed | No | cash | +60% | +309% | +626% | +13283% |
 | Applied Therapeutics, Inc. | APLT | Cycle Group Holdings Limited | 2025-12-11 | 14.3 | Phase 3 / pre-approval | +122% | $0.1→$0.1 | 3 | 8 | 316d | outbound | No | cash+CVR | -48% | -37% | -81% | -93% |
-| Generation Bio Co. | GBIO | XOMA Royalty Corporation | 2025-12-15 | 29.0 | preclinical | — | $—→$4.3 | 5 | 5 | 95d | outbound | No | cash+CVR | -8% | +47% | -53% | -72% |
+| Generation Bio Co. | GBIO | XOMA Royalty Corporation | 2025-12-15 | 29.0 | preclinical | -21% † | $—→$4.3 | 5 | 5 | 95d | outbound | No | cash+CVR | -8% | +47% | -53% | -72% |
 | Dynavax Technologies Corporation | DVAX | Sanofi | 2025-12-24 | 1,780 | commercial | +39% | $14.4→$15.5 | 3 | 2 | 376d | inbound | No | cash | +11% | +10% | -16% | -22% |
 | RAPT Therapeutics, Inc. | RAPT | GlaxoSmithKline LLC | 2026-01-20 | 1,793.5 | Phase 2b | +65% | $50.0→$58.0 | 4 | 2 | 110d | inbound | No | cash | +20% | +201% | +266% | -83% |
 | Arcellx, Inc. | ACLX | Gilead Sciences, Inc. | 2026-02-23 | 7,100 | Phase 3 / pre-approval | +87% | $98.0→$120.0 | 3 | 1 | 9d | inbound | No | mixed | -29% | -10% | +1% | -4% |
@@ -257,8 +258,10 @@
 | Kezar Life Sciences, Inc. | KZR | Aurinia Pharma U.S., Inc. | 2026-03-30 | 51.4 | Phase 2 | +12% | $—→$7.0 | 3 | 2 | 165d | outbound | No | cash+CVR | -2% | +70% | +26% | -22% |
 | Apellis Pharmaceuticals, Inc. | APLS | Biogen Inc. | 2026-03-31 | 5,300 | commercial | +142% | $26.0→$41.0 | 5 | 1 | 557d | inbound | Yes | cash+CVR | -32% | -24% | -30% | -70% |
 | Soleno Therapeutics, Inc. | SLNO | Neurocrine Biosciences, Inc. | 2026-04-06 | 2,741.1 | commercial | +34% | $50.0→$53.0 | 2 | 7 | 48d | inbound | No | cash | — | — | — | — |
-| KalVista Pharmaceuticals, Inc. | KALV | Chiesi Farmaceutici S.p.A. | 2026-04-29 | 1,900 | approved+marketed | — | $21.0→$27.0 | 6 | 4 | 76d | inbound | No | cash | +38% | +32% | +51% | +63% |
+| KalVista Pharmaceuticals, Inc. | KALV | Chiesi Farmaceutici S.p.A. | 2026-04-29 | 1,900 | approved+marketed | +40% † | $21.0→$27.0 | 6 | 4 | 76d | inbound | No | cash | +38% | +32% | +51% | +63% |
 | Assertio Holdings, Inc. | ASRT | Zydus Worldwide DMCC | 2026-05-13 | 166.4 | commercial | +76% | $13.5→$23.6 | 6 | 30 | 590d | outbound | No | cash | — | — | — | — |
+
+† Premium computed from the weekly price feed (offer vs. the ~4-week-pre-announcement unaffected close) where the filing did not state a headline premium. All other premiums are as stated in the dossier.
 
 ## Per-Deal Detail
 
@@ -333,7 +336,7 @@
 
 - **Announced / Closed:** 2006-11-06 / 2006-12-13 (completed)
 - **Deal size:** 3,700 $M | **Final offer:** $78.0/sh | **Payment:** cash
-- **Premium:** — — unknown
+- **Premium:** +60% *(computed from price feed)* — computed from weekly price feed vs. ~4-week-pre-announcement (unaffected) close
 - **Company stage:** commercial | **Lead asset:** Niaspan (Marketed)
 - **Offers:** low $60.0 → high $78.0 over 5 round(s)
 - **Parties interested:** 3 | **Process:** limited / targeted | **Direction:** mixed
@@ -427,7 +430,7 @@
 
 - **Announced / Closed:** 2007-06-03 / 2007-07-30 (completed)
 - **Deal size:** 1,498.3 $M | **Final offer:** $61.2/sh | **Payment:** mixed
-- **Premium:** — — unknown
+- **Premium:** +33% *(computed from price feed)* — computed from weekly price feed vs. ~4-week-pre-announcement (unaffected) close
 - **Company stage:** commercial | **Lead asset:** Hybrid Capture 2 (HC2) (Marketed)
 - **Offers:** low $58.0 → high $61.2 over 3 round(s)
 - **Parties interested:** 2 | **Process:** limited / targeted | **Direction:** mixed
@@ -763,7 +766,7 @@
 
 - **Announced / Closed:** 2009-05-18 / 2009-06-24 (completed)
 - **Deal size:** 67.4 $M | **Final offer:** $2.6/sh | **Payment:** cash
-- **Premium:** — — unknown
+- **Premium:** +43% *(computed from price feed)* — computed from weekly price feed vs. ~4-week-pre-announcement (unaffected) close
 - **Company stage:** approved+marketed | **Lead asset:** MEPACT (mifamurtide / L-MTP-PE) (Approved (Europe) / Phase 3 (US))
 - **Offers:** low $— → high $2.6 over 4 round(s)
 - **Parties interested:** 3 | **Process:** broad auction | **Direction:** outbound (target ran process / sought buyer)
@@ -817,7 +820,7 @@
 
 - **Announced / Closed:** 2009-07-14 / 2009-08-20 (completed)
 - **Deal size:** 361.9 $M | **Final offer:** $16.5/sh | **Payment:** cash
-- **Premium:** — — unknown
+- **Premium:** +38% *(computed from price feed)* — computed from weekly price feed vs. ~4-week-pre-announcement (unaffected) close
 - **Company stage:** commercial | **Lead asset:** Daytrana (Marketed)
 - **Offers:** low $14.0 → high $16.5 over 3 round(s)
 - **Parties interested:** 1 | **Process:** single bidder / bilateral | **Direction:** inbound (buyer approached target)
@@ -832,7 +835,7 @@
 
 - **Announced / Closed:** 2009-08-21 / 2009-12-15 (completed)
 - **Deal size:** 33.2 $M | **Final offer:** $1.2/sh | **Payment:** mixed + CVR
-- **Premium:** — — No explicit headline premium; final offer represents a 24% premium over BVF's hostile $1.00 bid and a premium to net cash per share, but was below the pre-announcement market price of $1.34 due to run-up in speculation.
+- **Premium:** -9% *(computed from price feed)* — computed from weekly price feed vs. ~4-week-pre-announcement (unaffected) close; filing note: No explicit headline premium; final offer represents a 24% premium over BVF's hostile $1.00 bid and a premium to net cash per share, but was below the pre-announcement market price of $1.34 due to run-up in speculation.
 - **Company stage:** Phase 2 | **Lead asset:** AV411 (Ibudilast) (Phase 2)
 - **Offers:** low $1.0 → high $1.2 over 3 round(s)
 - **Parties interested:** 2 | **Process:** limited / targeted | **Direction:** inbound (buyer approached target)
@@ -931,7 +934,7 @@
 
 - **Announced / Closed:** 2010-10-04 / 2011-04-08 (completed)
 - **Deal size:** 17,600 $M | **Final offer:** $74.0/sh | **Payment:** cash+CVR + CVR
-- **Premium:** — — not explicitly stated in dossier
+- **Premium:** +5% *(computed from price feed)* — computed from weekly price feed vs. ~4-week-pre-announcement (unaffected) close; filing note: not explicitly stated in dossier
 - **Company stage:** commercial | **Lead asset:** Alemtuzumab (Phase 3)
 - **Offers:** low $69.0 → high $74.0 over 2 round(s)
 - **Parties interested:** 3 | **Process:** single bidder / bilateral | **Direction:** inbound (buyer approached target)
@@ -1025,7 +1028,7 @@
 
 - **Announced / Closed:** 2011-02-22 / 2011-04-12 (completed)
 - **Deal size:** 1,119.3 $M | **Final offer:** $30.0/sh | **Payment:** cash+CVR + CVR
-- **Premium:** — — Premium not explicitly stated in dossier; deal price of $30.00 + CVR followed FDA approval and a competitive process.
+- **Premium:** +100% *(computed from price feed)* — computed from weekly price feed vs. ~4-week-pre-announcement (unaffected) close; filing note: Premium not explicitly stated in dossier; deal price of $30.00 + CVR followed FDA approval and a competitive process.
 - **Company stage:** approved+marketed | **Lead asset:** Viibryd (vilazodone hydrochloride) (Approved)
 - **Offers:** low $24.0 → high $30.0 over 3 round(s)
 - **Parties interested:** 23 | **Process:** broad auction | **Direction:** outbound (target ran process / sought buyer)
@@ -1278,7 +1281,7 @@
 
 - **Announced / Closed:** 2014-05-08 / 2014-06-23 (completed)
 - **Deal size:** 508.3 $M | **Final offer:** $6.4/sh | **Payment:** cash+CVR + CVR
-- **Premium:** — — unknown
+- **Premium:** +21% *(computed from price feed)* — computed from weekly price feed vs. ~4-week-pre-announcement (unaffected) close
 - **Company stage:** approved+marketed | **Lead asset:** Northera (droxidopa) (Approved (Accelerated))
 - **Offers:** low $6.4 → high $6.4 over 2 round(s)
 - **Parties interested:** 12 | **Process:** broad auction | **Direction:** outbound (target ran process / sought buyer)
@@ -1423,7 +1426,7 @@
 
 - **Announced / Closed:** 2015-01-11 / 2015-02-21 (completed)
 - **Deal size:** 5,200 $M | **Final offer:** $46.0/sh | **Payment:** cash
-- **Premium:** — — Premium not explicitly stated; pre-announcement close was $41.91 on 2015-01-09
+- **Premium:** +47% *(computed from price feed)* — computed from weekly price feed vs. ~4-week-pre-announcement (unaffected) close; filing note: Premium not explicitly stated; pre-announcement close was $41.91 on 2015-01-09
 - **Company stage:** commercial | **Lead asset:** Natpara / Natpar (pending approval)
 - **Offers:** low $41.0 → high $46.0 over 3 round(s)
 - **Parties interested:** 3 | **Process:** limited / targeted | **Direction:** inbound (buyer approached target)
@@ -1441,7 +1444,7 @@
 
 - **Announced / Closed:** 2015-02-22 / 2015-04-01 (completed)
 - **Deal size:** 11,300 $M | **Final offer:** $173.0/sh | **Payment:** cash
-- **Premium:** — — not explicitly stated in dossier
+- **Premium:** +37% *(computed from price feed)* — computed from weekly price feed vs. ~4-week-pre-announcement (unaffected) close; filing note: not explicitly stated in dossier
 - **Company stage:** commercial | **Lead asset:** Xifaxan 550 (rifaximin) for IBS-D (Phase 3 / Pending FDA Approval)
 - **Offers:** low $150.0 → high $173.0 over 7 round(s)
 - **Parties interested:** 7 | **Process:** broad auction | **Direction:** mixed
@@ -1456,7 +1459,7 @@
 
 - **Announced / Closed:** 2015-03-30 / 2015-05-05 (completed)
 - **Deal size:** 3,500 $M | **Final offer:** $101.0/sh | **Payment:** cash
-- **Premium:** — — unknown
+- **Premium:** +50% *(computed from price feed)* — computed from weekly price feed vs. ~4-week-pre-announcement (unaffected) close
 - **Company stage:** Phase 3 / pre-approval | **Lead asset:** SD-809 (deutetrabenazine) (Phase 3 (Completed))
 - **Offers:** low $85.0 → high $101.0 over 3 round(s)
 - **Parties interested:** 6 | **Process:** broad auction | **Direction:** inbound (buyer approached target)
@@ -1485,7 +1488,7 @@
 
 - **Announced / Closed:** 2015-03-30 / 2015-05-07 (completed)
 - **Deal size:** 1,100 $M | **Final offer:** $46.0/sh | **Payment:** cash
-- **Premium:** — — unknown
+- **Premium:** +56% *(computed from price feed)* — computed from weekly price feed vs. ~4-week-pre-announcement (unaffected) close
 - **Company stage:** commercial | **Lead asset:** RAVICTI (Marketed)
 - **Offers:** low $30.0 → high $46.0 over 5 round(s)
 - **Parties interested:** 4 | **Process:** limited / targeted | **Direction:** inbound (buyer approached target)
@@ -1832,7 +1835,7 @@
 
 - **Announced / Closed:** 2017-01-18 / 2017-03-01 (completed)
 - **Deal size:** 957.7 $M | **Final offer:** $46.5/sh | **Payment:** cash
-- **Premium:** — — unknown
+- **Premium:** +29% *(computed from price feed)* — computed from weekly price feed vs. ~4-week-pre-announcement (unaffected) close
 - **Company stage:** Phase 3 | **Lead asset:** Lasmiditan (oral) (Phase 3)
 - **Offers:** low $42.7 → high $46.5 over 3 round(s)
 - **Parties interested:** 9 | **Process:** broad auction | **Direction:** inbound (buyer approached target)
@@ -2074,7 +2077,7 @@
 
 - **Announced / Closed:** 2018-07-03 / 2018-08-14 (completed)
 - **Deal size:** 130 $M | **Final offer:** $11.5/sh | **Payment:** cash
-- **Premium:** — — Significant premium over unaffected share price prior to January 31, 2018 announcement of strategic alternatives
+- **Premium:** +29% *(computed from price feed)* — computed from weekly price feed vs. ~4-week-pre-announcement (unaffected) close; filing note: Significant premium over unaffected share price prior to January 31, 2018 announcement of strategic alternatives
 - **Company stage:** approved+marketed | **Lead asset:** Crinone (marketed)
 - **Offers:** low $8.2 → high $11.5 over — round(s)
 - **Parties interested:** 92 | **Process:** broad auction | **Direction:** mixed
@@ -2206,7 +2209,7 @@
 
 - **Announced / Closed:** 2019-09-30 / 2019-11-12 (completed)
 - **Deal size:** 868 $M | **Final offer:** $29.0/sh | **Payment:** cash+CVR + CVR
-- **Premium:** — — unknown
+- **Premium:** +84% *(computed from price feed)* — computed from weekly price feed vs. ~4-week-pre-announcement (unaffected) close
 - **Company stage:** commercial | **Lead asset:** Doptelet (avatrombopag) (approved+marketed)
 - **Offers:** low $23.0 → high $29.0 over 2 round(s)
 - **Parties interested:** 5 | **Process:** limited / targeted | **Direction:** inbound (buyer approached target)
@@ -2222,7 +2225,7 @@
 
 - **Announced / Closed:** 2019-11-24 / 2020-01-06 (completed)
 - **Deal size:** 9,700 $M | **Final offer:** $85.0/sh | **Payment:** cash
-- **Premium:** — — unknown
+- **Premium:** +49% *(computed from price feed)* — computed from weekly price feed vs. ~4-week-pre-announcement (unaffected) close
 - **Company stage:** Phase 3 / pre-approval | **Lead asset:** Inclisiran (Phase 3)
 - **Offers:** low $74.0 → high $90.0 over 4 round(s)
 - **Parties interested:** 12 | **Process:** broad auction | **Direction:** mixed
@@ -2289,7 +2292,7 @@
 
 - **Announced / Closed:** 2020-01-10 / 2020-02-20 (completed)
 - **Deal size:** 1,025.5 $M | **Final offer:** $18.8/sh | **Payment:** cash
-- **Premium:** — — unknown
+- **Premium:** +48% *(computed from price feed)* — computed from weekly price feed vs. ~4-week-pre-announcement (unaffected) close
 - **Company stage:** commercial | **Lead asset:** lebrikizumab (Phase 3)
 - **Offers:** low $13.0 → high $18.8 over 3 round(s)
 - **Parties interested:** 12 | **Process:** limited / targeted | **Direction:** outbound (target ran process / sought buyer)
@@ -2324,7 +2327,7 @@
 
 - **Announced / Closed:** 2020-03-03 / unknown (pending)
 - **Deal size:** — $M | **Final offer:** $39.0/sh | **Payment:** cash
-- **Premium:** — — unknown
+- **Premium:** +25% *(computed from price feed)* — computed from weekly price feed vs. ~4-week-pre-announcement (unaffected) close
 - **Company stage:** approved+marketed | **Lead asset:** Molecular Diagnostics and Sample Technologies (Marketed)
 - **Offers:** low $39.0 → high $39.0 over — round(s)
 - **Parties interested:** — | **Process:** single bidder / bilateral | **Direction:** inbound (buyer approached target)
@@ -2756,7 +2759,7 @@
 
 - **Announced / Closed:** 2022-05-23 / 2022-07-11 (completed)
 - **Deal size:** 113 $M | **Final offer:** $2.2/sh | **Payment:** cash
-- **Premium:** — — Premium not explicitly stated in dossier; final offer of $2.20 vs. prior trading prices. News headline mentions 60% premium, but basis unclear.
+- **Premium:** +17% *(computed from price feed)* — computed from weekly price feed vs. ~4-week-pre-announcement (unaffected) close; filing note: Premium not explicitly stated in dossier; final offer of $2.20 vs. prior trading prices. News headline mentions 60% premium, but basis unclear.
 - **Company stage:** Phase 3 / pre-approval | **Lead asset:** Sulbactam-durlobactam (SUL-DUR) (Phase 3)
 - **Offers:** low $1.8 → high $2.2 over 3 round(s)
 - **Parties interested:** 34 | **Process:** limited / targeted | **Direction:** inbound (buyer approached target)
@@ -2771,7 +2774,7 @@
 
 - **Announced / Closed:** 2022-05-31 / not applicable (terminated)
 - **Deal size:** 88.5 $M | **Final offer:** $10.0/sh | **Payment:** cash
-- **Premium:** — — unknown
+- **Premium:** +367% *(computed from price feed)* — computed from weekly price feed vs. ~4-week-pre-announcement (unaffected) close
 - **Company stage:** commercial | **Lead asset:** IMVEXXY (Approved)
 - **Offers:** low $10.0 → high $10.0 over 4 round(s)
 - **Parties interested:** 83 | **Process:** broad auction | **Direction:** outbound (target ran process / sought buyer)
@@ -2889,7 +2892,7 @@
 
 - **Announced / Closed:** 2022-10-18 / 2022-12-01 (completed)
 - **Deal size:** 487 $M | **Final offer:** $12.5/sh | **Payment:** cash+CVR + CVR
-- **Premium:** — — unknown
+- **Premium:** +142% *(computed from price feed)* — computed from weekly price feed vs. ~4-week-pre-announcement (unaffected) close
 - **Company stage:** Phase 1/2 | **Lead asset:** AK-OTOF (Phase 1/2 (IND cleared))
 - **Offers:** low $9.0 → high $12.5 over 5 round(s)
 - **Parties interested:** 4 | **Process:** limited / targeted | **Direction:** inbound (buyer approached target)
@@ -2974,7 +2977,7 @@
 
 - **Announced / Closed:** 2023-01-09 / 2023-02-24 (completed)
 - **Deal size:** 1,800 $M | **Final offer:** $36/sh | **Payment:** cash+CVR + CVR
-- **Premium:** — — unknown
+- **Premium:** +118% *(computed from price feed)* — computed from weekly price feed vs. ~4-week-pre-announcement (unaffected) close
 - **Company stage:** Phase 2 | **Lead asset:** baxdrostat (CIN-107) (Phase 2)
 - **Offers:** low $22.0 → high $36.0 over 8 round(s)
 - **Parties interested:** 3 | **Process:** single bidder / bilateral | **Direction:** inbound (buyer approached target)
@@ -3006,7 +3009,7 @@
 
 - **Announced / Closed:** 2023-01-31 / 2023-04-27 (completed)
 - **Deal size:** 16.5 $M | **Final offer:** $0.5/sh | **Payment:** cash
-- **Premium:** — — Premium not explicitly stated in the dossier; final price of $0.45 was significantly negotiated and close to recent trading prices.
+- **Premium:** +105% *(computed from price feed)* — computed from weekly price feed vs. ~4-week-pre-announcement (unaffected) close; filing note: Premium not explicitly stated in the dossier; final price of $0.45 was significantly negotiated and close to recent trading prices.
 - **Company stage:** commercial | **Lead asset:** DPP HIV-Syphilis System (CLIA Waived)
 - **Offers:** low $0.4 → high $0.5 over 4 round(s)
 - **Parties interested:** 80 | **Process:** broad auction | **Direction:** outbound (target ran process / sought buyer)
@@ -3044,7 +3047,7 @@
 
 - **Announced / Closed:** 2023-03-27 / 2023-05-03 (completed)
 - **Deal size:** 97.4 $M | **Final offer:** $1.9/sh | **Payment:** cash+CVR + CVR
-- **Premium:** — — Board considered substantial premium to historical market prices prior to the March 14 proposal; specific unaffected price not explicitly stated in dossier
+- **Premium:** +36% *(computed from price feed)* — computed from weekly price feed vs. ~4-week-pre-announcement (unaffected) close; filing note: Board considered substantial premium to historical market prices prior to the March 14 proposal; specific unaffected price not explicitly stated in dossier
 - **Company stage:** Phase 2 | **Lead asset:** JTX-8064 (Phase 2)
 - **Offers:** low $1.8 → high $1.9 over 2 round(s)
 - **Parties interested:** — | **Process:** single bidder / bilateral | **Direction:** inbound (buyer approached target)
@@ -3155,7 +3158,7 @@
 
 - **Announced / Closed:** 2023-08-09 / 2023-09-25 (completed)
 - **Deal size:** 109 $M | **Final offer:** $4.0/sh | **Payment:** cash+CVR + CVR
-- **Premium:** — — unknown
+- **Premium:** +14% *(computed from price feed)* — computed from weekly price feed vs. ~4-week-pre-announcement (unaffected) close
 - **Company stage:** Phase 1/2 | **Lead asset:** DB-OTO (Phase 1/2)
 - **Offers:** low $3.2 → high $6.5 over 7 round(s)
 - **Parties interested:** 5 | **Process:** limited / targeted | **Direction:** inbound (buyer approached target)
@@ -3245,7 +3248,7 @@
 
 - **Announced / Closed:** 2023-12-12 / 2024-02-19 (completed)
 - **Deal size:** 1,016.1 $M | **Final offer:** $15.0/sh | **Payment:** cash+CVR + CVR
-- **Premium:** — — unknown
+- **Premium:** +119% *(computed from price feed)* — computed from weekly price feed vs. ~4-week-pre-announcement (unaffected) close
 - **Company stage:** Phase 2 | **Lead asset:** IVX-A12 (Phase 2)
 - **Offers:** low $12.0 → high $15.0 over 4 round(s)
 - **Parties interested:** 13 | **Process:** limited / targeted | **Direction:** outbound (target ran process / sought buyer)
@@ -3477,7 +3480,7 @@
 
 - **Announced / Closed:** 2024-08-12 / 2025-02-06 (completed)
 - **Deal size:** 382 $M | **Final offer:** $3.6/sh | **Payment:** cash
-- **Premium:** — — Not explicitly stated; final offer of $3.65 was below pre-announcement trading levels.
+- **Premium:** +2% *(computed from price feed)* — computed from weekly price feed vs. ~4-week-pre-announcement (unaffected) close; filing note: Not explicitly stated; final offer of $3.65 was below pre-announcement trading levels.
 - **Company stage:** commercial | **Lead asset:** DAXXIFY (commercial)
 - **Offers:** low $2.2 → high $9.2 over 10 round(s)
 - **Parties interested:** 13 | **Process:** broad auction | **Direction:** inbound (buyer approached target)
@@ -3572,7 +3575,7 @@
 
 - **Announced / Closed:** 2025-02-21 / 2025-06-02 (completed)
 - **Deal size:** 95.9 $M | **Final offer:** $9.8/sh | **Payment:** cash+CVR + CVR
-- **Premium:** — — unknown
+- **Premium:** -62% *(computed from price feed)* — computed from weekly price feed vs. ~4-week-pre-announcement (unaffected) close
 - **Company stage:** approved+marketed | **Lead asset:** LYFGENIA (Marketed)
 - **Offers:** low $3.0 → high $9.8 over 5 round(s)
 - **Parties interested:** 3 | **Process:** single bidder / bilateral | **Direction:** outbound (target ran process / sought buyer)
@@ -3645,7 +3648,7 @@
 
 - **Announced / Closed:** 2025-05-01 / 2025-06-20 (completed)
 - **Deal size:** 34.8 $M | **Final offer:** $0.6/sh | **Payment:** cash+CVR + CVR
-- **Premium:** — — unknown
+- **Premium:** -30% *(computed from price feed)* — computed from weekly price feed vs. ~4-week-pre-announcement (unaffected) close
 - **Company stage:** Phase 1/2 (discontinued lead asset) | **Lead asset:** istisociclib (KB-0742) (Discontinued)
 - **Offers:** low $0.9 → high $0.6 over 2 round(s)
 - **Parties interested:** 25 | **Process:** broad auction | **Direction:** outbound (target ran process / sought buyer)
@@ -3729,7 +3732,7 @@
 
 - **Announced / Closed:** 2025-06-17 / 2025-07-25 (completed)
 - **Deal size:** 1,010 $M | **Final offer:** $10.5/sh | **Payment:** cash+CVR + CVR
-- **Premium:** — — Premium not explicitly stated in dossier; last pre-announcement close was $6.16 on 2025-06-13.
+- **Premium:** +127% *(computed from price feed)* — computed from weekly price feed vs. ~4-week-pre-announcement (unaffected) close; filing note: Premium not explicitly stated in dossier; last pre-announcement close was $6.16 on 2025-06-13.
 - **Company stage:** Phase 1b | **Lead asset:** VERVE-102 (Phase 1b)
 - **Offers:** low $10.0 → high $10.5 over 3 round(s)
 - **Parties interested:** 7 | **Process:** limited / targeted | **Direction:** inbound (buyer approached target)
@@ -3745,7 +3748,7 @@
 
 - **Announced / Closed:** 2025-06-27 / 2025-08-11 (completed)
 - **Deal size:** 7.9 $M | **Final offer:** $0.3/sh | **Payment:** cash+CVR + CVR
-- **Premium:** — — Deal was a liquidation alternative; premium not meaningful vs. prior trading. Board compared to estimated dissolution value of $0.33/share.
+- **Premium:** +3% *(computed from price feed)* — computed from weekly price feed vs. ~4-week-pre-announcement (unaffected) close; filing note: Deal was a liquidation alternative; premium not meaningful vs. prior trading. Board compared to estimated dissolution value of $0.33/share.
 - **Company stage:** Phase 1 (Discontinued) | **Lead asset:** TIDAL-01 (Phase 1 (Discontinued))
 - **Offers:** low $— → high $0.3 over 3 round(s)
 - **Parties interested:** 3 | **Process:** limited / targeted | **Direction:** outbound (target ran process / sought buyer)
@@ -3779,7 +3782,7 @@
 
 - **Announced / Closed:** 2025-07-08 / 2025-08-19 (completed)
 - **Deal size:** 213.5 $M | **Final offer:** $4.4/sh | **Payment:** cash+CVR + CVR
-- **Premium:** — — Document provides final offer price but does not explicitly state a headline premium percentage or definitive unaffected price. Last pre-announcement close (2025-07-04) was $4.46.
+- **Premium:** -8% *(computed from price feed)* — computed from weekly price feed vs. ~4-week-pre-announcement (unaffected) close; filing note: Document provides final offer price but does not explicitly state a headline premium percentage or definitive unaffected price. Last pre-announcement close (2025-07-04) was $4.46.
 - **Company stage:** Phase 2 | **Lead asset:** CRG-022 (firi-cel) (Phase 2 (Discontinued))
 - **Offers:** low $4.4 → high $4.5 over 3 round(s)
 - **Parties interested:** 19 | **Process:** broad auction | **Direction:** outbound (target ran process / sought buyer)
@@ -3823,7 +3826,7 @@
 
 - **Announced / Closed:** 2025-08-04 / 2025-09-17 (completed)
 - **Deal size:** 103.0 $M | **Final offer:** $1.9/sh | **Payment:** cash+CVR + CVR
-- **Premium:** — — Premium not stated and not computable from provided data as the deal was a cash-out of a failed biotech with no unaffected pre-announcement price clearly defined.
+- **Premium:** -5% *(computed from price feed)* — computed from weekly price feed vs. ~4-week-pre-announcement (unaffected) close; filing note: Premium not stated and not computable from provided data as the deal was a cash-out of a failed biotech with no unaffected pre-announcement price clearly defined.
 - **Company stage:** Phase 2b (Discontinued) | **Lead asset:** HIL-214 (Phase 2b (Discontinued))
 - **Offers:** low $— → high $2.3 over 2 round(s)
 - **Parties interested:** 33 | **Process:** broad auction | **Direction:** outbound (target ran process / sought buyer)
@@ -3838,7 +3841,7 @@
 
 - **Announced / Closed:** 2025-08-04 / 2025-11-13 (completed)
 - **Deal size:** 27.4 $M | **Final offer:** $1.0/sh | **Payment:** mixed + CVR
-- **Premium:** — — unknown
+- **Premium:** -21% *(computed from price feed)* — computed from weekly price feed vs. ~4-week-pre-announcement (unaffected) close
 - **Company stage:** Phase 1 | **Lead asset:** EGFRd2 (PF-8046052) (Phase 1)
 - **Offers:** low $1.0 → high $1.2 over 2 round(s)
 - **Parties interested:** — | **Process:** broad auction | **Direction:** outbound (target ran process / sought buyer)
@@ -3873,7 +3876,7 @@
 
 - **Announced / Closed:** 2025-08-25 / 2025-10-07 (completed)
 - **Deal size:** 287.6 $M | **Final offer:** $5.3/sh | **Payment:** cash+CVR + CVR
-- **Premium:** — — Not explicitly stated in dossier; last pre-announcement close was $4.85 on 2025-08-22, which would imply a ~10.3% premium to that close, but dossier does not state an unaffected price or headline premium figure.
+- **Premium:** -4% *(computed from price feed)* — computed from weekly price feed vs. ~4-week-pre-announcement (unaffected) close; filing note: Not explicitly stated in dossier; last pre-announcement close was $4.85 on 2025-08-22, which would imply a ~10.3% premium to that close, but dossier does not state an unaffected price or headline premium figure.
 - **Company stage:** commercial | **Lead asset:** FUROSCIX (commercial)
 - **Offers:** low $4.5 → high $5.3 over 6 round(s)
 - **Parties interested:** 3 | **Process:** broad auction | **Direction:** mixed
@@ -3942,7 +3945,7 @@
 
 - **Announced / Closed:** 2025-10-24 / 2025-12-09 (completed)
 - **Deal size:** 275.3 $M | **Final offer:** $3.6/sh | **Payment:** cash+CVR + CVR
-- **Premium:** — — Not determinable from dossier. The deal was driven by Adverum's critical need for capital with an estimated liquidation value of $0.03/share, making standard premium calculations inapplicable
+- **Premium:** -21% *(computed from price feed)* — computed from weekly price feed vs. ~4-week-pre-announcement (unaffected) close; filing note: Not determinable from dossier. The deal was driven by Adverum's critical need for capital with an estimated liquidation value of $0.03/share, making standard premium calculations inapplicable
 - **Company stage:** Phase 3 / pre-approval | **Lead asset:** Ixoberogene soroparvovec (Ixo-vec / ADVM-022) (Phase 3)
 - **Offers:** low $4.1 → high $3.6 over 3 round(s)
 - **Parties interested:** 30 | **Process:** broad auction | **Direction:** mixed
@@ -4026,7 +4029,7 @@
 
 - **Announced / Closed:** 2025-12-15 / 2026-02-09 (completed)
 - **Deal size:** 29.0 $M | **Final offer:** $4.3/sh | **Payment:** cash+CVR + CVR
-- **Premium:** — — unknown
+- **Premium:** -21% *(computed from price feed)* — computed from weekly price feed vs. ~4-week-pre-announcement (unaffected) close
 - **Company stage:** preclinical | **Lead asset:** ctLNP system (Preclinical)
 - **Offers:** low $— → high $4.3 over 5 round(s)
 - **Parties interested:** 5 | **Process:** broad auction | **Direction:** outbound (target ran process / sought buyer)
@@ -4201,7 +4204,7 @@
 
 - **Announced / Closed:** 2026-04-29 / 2026-06-11 (completed)
 - **Deal size:** 1,900 $M | **Final offer:** $27.0/sh | **Payment:** cash
-- **Premium:** — — unknown
+- **Premium:** +40% *(computed from price feed)* — computed from weekly price feed vs. ~4-week-pre-announcement (unaffected) close
 - **Company stage:** approved+marketed | **Lead asset:** EKTERLY (sebetralstat) (Approved / Commercial)
 - **Offers:** low $21.0 → high $27.0 over 6 round(s)
 - **Parties interested:** 4 | **Process:** limited / targeted | **Direction:** inbound (buyer approached target)

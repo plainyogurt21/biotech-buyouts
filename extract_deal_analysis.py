@@ -20,14 +20,16 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-ROOT = Path("/Users/adusubramanian/Documents/biotech_analysis")
-REPORTS_DIR = ROOT / "buyouts" / "reports"
-CACHE_DIR = ROOT / "buyouts" / "data" / "llm_cache" / "deal_analysis"
+ROOT = Path(__file__).resolve().parent          # .../buyouts
+REPORTS_DIR = ROOT / "reports"
+DATA_DIR = ROOT / "data"
+DEALS_JSON = DATA_DIR / "deals.json"
+CACHE_DIR = DATA_DIR / "llm_cache" / "deal_analysis"
 CACHE_DIR.mkdir(parents=True, exist_ok=True)
-OUT_PAGE = ROOT / "buyouts" / "COMPREHENSIVE_DEAL_ANALYSIS.md"
+OUT_PAGE = ROOT / "COMPREHENSIVE_DEAL_ANALYSIS.md"
 
 MODEL = "deepseek/deepseek-v4-pro"
-API_KEY = os.environ["OPENROUTER_API_KEY"]
+API_KEY = os.environ.get("OPENROUTER_API_KEY")  # only needed for live extraction, not --build
 URL = "https://openrouter.ai/api/v1/chat/completions"
 
 MAX_CHARS = 220_000  # plenty for metadata + timeline + interaction + inflection + price table
@@ -205,13 +207,50 @@ def median(xs):
     return xs[n // 2] if n % 2 else (xs[n // 2 - 1] + xs[n // 2]) / 2
 
 
+def load_pipeline_premiums() -> dict:
+    """Map source-report filename -> deterministic premium_to_unaffected (%),
+    from the parse.py/analyze.py pipeline (data/deals.json). Used to backfill the
+    premium where the LLM left it null but the weekly price feed supports one."""
+    if not DEALS_JSON.exists():
+        return {}
+    out = {}
+    for d in json.loads(DEALS_JSON.read_text()):
+        p = d.get("premium_to_unaffected")
+        if isinstance(p, (int, float)):
+            out[d["file"]] = round(p * 100, 1)   # fraction -> percent
+    return out
+
+
+def merge_premium(rows: list[dict]):
+    """Set r['_prem_pct'] / r['_prem_src'] on each row. Prefer the filing-stated
+    LLM premium; fall back to the pipeline's price-feed premium when the LLM left
+    it null. r['_prem_src'] is 'filing', 'price feed', or None."""
+    pipe = load_pipeline_premiums()
+    for r in rows:
+        llm_p = num((r.get("premium") or {}).get("pct"))
+        if llm_p is not None:
+            r["_prem_pct"], r["_prem_src"] = llm_p, "filing"
+            continue
+        fb = pipe.get(r.get("_source_file"))
+        if fb is not None:
+            r["_prem_pct"], r["_prem_src"] = fb, "price feed"
+            basis = (r.get("premium") or {}).get("basis") or ""
+            note = "computed from weekly price feed vs. ~4-week-pre-announcement (unaffected) close"
+            r.setdefault("premium", {})
+            r["premium"]["basis"] = f"{note}" + (f"; filing note: {basis}" if basis and basis != "unknown" else "")
+        else:
+            r["_prem_pct"], r["_prem_src"] = None, None
+
+
 def build_page(rows: list[dict]):
     rows = [r for r in rows if r.get("company")]
     rows.sort(key=lambda r: (r.get("announcement_date") or "9999"))
+    merge_premium(rows)
 
     n = len(rows)
-    premiums = [num((r.get("premium") or {}).get("pct")) for r in rows]
-    premiums = [p for p in premiums if p is not None]
+    premiums = [r["_prem_pct"] for r in rows if r.get("_prem_pct") is not None]
+    n_filing = sum(1 for r in rows if r.get("_prem_src") == "filing")
+    n_feed = sum(1 for r in rows if r.get("_prem_src") == "price feed")
     parties = [num(r.get("num_parties_interested")) for r in rows]
     parties = [p for p in parties if p is not None]
     eng_days = [num(r.get("engagement_to_deal_days")) for r in rows]
@@ -236,6 +275,7 @@ def build_page(rows: list[dict]):
     L.append("| Metric | Value |")
     L.append("| --- | --- |")
     L.append(f"| Deals with a computable premium | {len(premiums)} |")
+    L.append(f"| — stated in filing / computed from price feed | {n_filing} / {n_feed} |")
     if premiums:
         L.append(f"| Median premium | {median(premiums):+.0f}% |")
         L.append(f"| Premium range | {min(premiums):+.0f}% to {max(premiums):+.0f}% |")
@@ -260,7 +300,9 @@ def build_page(rows: list[dict]):
     L.append("| " + " | ".join(hdr) + " |")
     L.append("| " + " | ".join("---" for _ in hdr) + " |")
     for r in rows:
-        prem = (r.get("premium") or {}).get("pct")
+        prem_cell = fmt(num(r.get("_prem_pct")), pct=True)
+        if r.get("_prem_src") == "price feed" and prem_cell != "—":
+            prem_cell += " †"
         low = r.get("offer_low_per_share")
         high = r.get("offer_high_per_share")
         offer_rng = "—"
@@ -277,7 +319,7 @@ def build_page(rows: list[dict]):
             r.get("announcement_date", "—"),
             fmt(num(r.get("deal_size_usd_m"))),
             (r.get("company_stage") or "—")[:24],
-            fmt(num(prem), pct=True),
+            prem_cell,
             offer_rng,
             fmt(num(r.get("num_offers_or_rounds"))),
             fmt(num(r.get("num_parties_interested"))),
@@ -292,6 +334,10 @@ def build_page(rows: list[dict]):
         ]
         L.append("| " + " | ".join(str(c).replace("|", "/") for c in cells) + " |")
     L.append("")
+    L.append("† Premium computed from the weekly price feed (offer vs. the ~4-week-pre-announcement "
+             "unaffected close) where the filing did not state a headline premium. All other premiums "
+             "are as stated in the dossier.")
+    L.append("")
 
     # ---- Per-deal detail ----
     L.append("## Per-Deal Detail")
@@ -305,7 +351,8 @@ def build_page(rows: list[dict]):
         L.append(f"- **Deal size:** {fmt(num(r.get('deal_size_usd_m')))} $M | "
                  f"**Final offer:** ${fmt(num(r.get('final_offer_per_share')))}/sh | "
                  f"**Payment:** {r.get('payment_type','—')}{' + CVR' if r.get('has_cvr') else ''}")
-        L.append(f"- **Premium:** {fmt(num(prem.get('pct')), pct=True)} — {prem.get('basis','—')}")
+        src_tag = " *(computed from price feed)*" if r.get("_prem_src") == "price feed" else ""
+        L.append(f"- **Premium:** {fmt(num(r.get('_prem_pct')), pct=True)}{src_tag} — {prem.get('basis','—')}")
         L.append(f"- **Company stage:** {r.get('company_stage','—')} | "
                  f"**Lead asset:** {r.get('lead_asset','—')} ({r.get('lead_asset_stage','—')})")
         L.append(f"- **Offers:** low ${fmt(num(r.get('offer_low_per_share')))} → high "
